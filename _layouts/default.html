@@ -12,12 +12,13 @@
       {% if site.logo %}<img src="{{ site.logo | relative_url }}" alt="{{ site.title }}">{% endif %}
       <h1>{{ site.title }}</h1>
       <p class="role">{{ site.description }}</p>
-      <ul class="contact">
-        <li>{{ site.location }}</li>
-        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-        <li><a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="{{ site.github_url }}" target="_blank" rel="noopener">GitHub</a></li>
-      </ul>
+      <p class="location">{{ site.location }}</p>
+      <p class="links">
+        <a href="mailto:{{ site.email }}">Email</a> ·
+        <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a> ·
+        <a href="{{ site.github_url }}" target="_blank" rel="noopener">GitHub</a>
+      </p>
+      <p class="bio">{{ site.bio }}</p>
     </header>
     <section>
       {{ content }}
