@@ -91,6 +91,10 @@
       {% if site.education %}<p class="label side edu-label">Education</p><p class="edu">{{ site.education }}</p>{% endif %}
     </header>
     <section>
+      <nav class="nav">
+        <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="on"{% endif %}>Overview</a>
+        <a href="{{ '/journey/' | relative_url }}" {% if page.url == '/journey/' %}class="on"{% endif %}>Journey</a>
+      </nav>
       {{ content }}
     </section>
   </div>
