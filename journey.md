@@ -14,7 +14,7 @@ permalink: /journey/
   </div>
   <div class="journey">
     <div class="wheel-wrap">
-      <div class="wheel" id="wheel" tabindex="0" aria-label="Career years, use arrow keys to move"></div>
+      <div class="wheel" id="wheel" tabindex="0" aria-label="Career milestones, use arrow keys to move"></div>
       <div class="wheel-line"></div>
       <div class="wheel-btns">
         <button id="wheel-up" type="button">↑ Newer</button>
