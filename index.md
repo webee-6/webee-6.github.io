@@ -5,17 +5,17 @@ layout: default
 <p class="intro">{{ site.bio }}</p>
 
 <div class="facts">
-  <div><strong>11+ yrs</strong><span>Hardware and firmware security</span></div>
-  <div><strong>32-socket</strong><span>Servers secured end to end</span></div>
-  <div><strong>MobiCom</strong><span>Published research, 2026</span></div>
+  <div><strong>11+ yrs</strong><span>Attacking and defending hardware</span></div>
+  <div><strong>Defense-grade</strong><span>Secured military communications</span></div>
+  <div><strong>MobiCom '26</strong><span>Published hardware privacy research</span></div>
 </div>
 
 <div class="block">
-  <p class="label">Selected work</p>
-  <div class="work"><span class="kind def">Defend</span><div><h3>Secure boot under attack</h3><p>Tamper-tested the boot chain on Intel servers up to 32 sockets.</p></div></div>
-  <div class="work"><span class="kind atk">Attack</span><div><h3>~20 vulnerabilities found and fixed</h3><p>Default credentials and privilege escalation in Redfish and IPMI.</p></div></div>
-  <div class="work"><span class="kind atk">Attack</span><div><h3>Pulling keys out of a chip</h3><p>Recovered an 80-bit key with power analysis; glitched past a password check.</p></div></div>
-  <div class="work"><span class="kind atk">Attack</span><div><h3>Robot privacy leakage</h3><p>Identified users with 99% accuracy from a robot's radio signals.</p></div></div>
+  <p class="label">What sets my work apart</p>
+  <div class="work"><span class="kind atk">Attack</span><div><h3>Side-channel attacks on real products, not lab boards</h3><p>Took power analysis from test chips to a commercial robot, showing its battery line leaks what the user is doing.</p></div></div>
+  <div class="work"><span class="kind atk">Attack</span><div><h3>Identifying people from radio signals alone</h3><p>Showed a robot's UWB sensors reveal who is using it with 99% accuracy, with no camera or login. Published at ACM MobiCom.</p></div></div>
+  <div class="work"><span class="kind atk">Attack</span><div><h3>Breaking home-grown military crypto</h3><p>Attacked a custom key exchange and SSL stack built for Indian defense communications before it went to field trials.</p></div></div>
+  <div class="work"><span class="kind def">Defend</span><div><h3>The security gate every server ships through</h3><p>My firmware security suite became the final check on every BullSequana server before it left the factory.</p></div></div>
 </div>
 
 <div class="block">
