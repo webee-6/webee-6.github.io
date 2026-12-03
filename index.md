@@ -33,6 +33,3 @@ AWS hackathon finalist: built guardrails for an AI assistant for first responder
 | BMC Firmware Security Engineer, Atos / Eviden | 2019 – 2025 |
 | Security Products Engineer, Tata Power SED | 2014 – 2019 |
 
-## Contact
-
-[Email](mailto:varumugam@mail.smu.edu) · [LinkedIn](https://linkedin.com/in/vinobalaji-arumugam-88514aa9) · [GitHub](https://github.com/webee-6)
