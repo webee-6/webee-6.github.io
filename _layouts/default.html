@@ -22,7 +22,9 @@
         <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a> ·
         <a href="{{ site.github_url }}" target="_blank" rel="noopener">GitHub</a>
       </p>
+      {% if site.resume %}<p><a class="cta" href="{{ site.resume | relative_url }}" target="_blank" rel="noopener">Download resume</a></p>{% endif %}
       <p class="bio">{{ site.bio }}</p>
+      {% if site.education %}<p class="label side">Education</p><p class="edu">{{ site.education }}</p>{% endif %}
     </header>
     <section>
       {{ content }}
