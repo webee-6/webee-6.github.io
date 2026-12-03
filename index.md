@@ -6,15 +6,11 @@ layout: default
   <p class="label">Expertise</p>
   <div class="tags">
     <span>AI server platforms</span>
-    <span>Server validation</span>
     <span>Datacenter</span>
     <span>High-performance computing</span>
     <span>Firmware security</span>
-    <span>Secure boot</span>
     <span>Hardware root-of-trust</span>
     <span>Secure communication</span>
-    <span>Networking</span>
-    <span>Edge devices</span>
     <span>Machine learning</span>
     <span>Generative AI</span>
   </div>
@@ -26,7 +22,7 @@ layout: default
     <div class="card">
       <p class="meta">Celestica · Current</p>
       <h3>AI server platform validation</h3>
-      <p>Leading validation of server platforms built for AI workloads.</p>
+      <p>Leading validation across BMC, BIOS, and system firmware for AI-focused server platforms.</p>
     </div>
     <div class="card">
       <p class="meta">Atos / Eviden</p>
@@ -54,7 +50,7 @@ layout: default
   </div>
   <div class="item">
     <h3>An Unobtrusive RF Sensing Solution for Passive Human-Robot Interaction Verification</h3>
-    <p>M.S. Thesis, SMU, 2025 · Featured in the SMU Lyle 2025 Annual Report · <a href="https://scholar.smu.edu/engineering_compsci_etds/52/">Thesis</a> · <a href="https://github.com/webee-6/Quadruped-User-Identification">Code</a></p>
+    <p><strong>V. Arumugam</strong>, Z. Deng, C. Wang · ACM MobiCom 2026 · Short paper · <a href="https://dl.acm.org/doi/10.1145/3795866.3844759" target="_blank" rel="noopener">Paper</a></p>
   </div>
 </div>
 
@@ -70,4 +66,4 @@ layout: default
   <p class="label">Recognition</p>
   <div class="item"><h3>Finalist, AWS Breaking Barriers Hackathon</h3><p>GenAI safety layer for first responders · 2025</p></div>
   <div class="item"><h3>1st Prize, Dallas AI Summer Program</h3><p>Code Mentor, an LLM-based programming tutor · 2024</p></div>
-</div>
+</div> 
