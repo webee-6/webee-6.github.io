@@ -28,67 +28,42 @@
       <p class="label side">Expertise</p>
 
       <details class="pillar">
-        <summary>Platform and firmware security</summary>
-        <p class="desc">Making sure servers only boot and run trusted code.</p>
+        <summary>Side-channel and fault attacks</summary>
+        <p class="desc">Extracting secrets from power, timing, and glitches, on production devices.</p>
         <div class="tags">
-          <span>Secure boot chain</span><span>Hardware root-of-trust</span><span>TPM 2.0</span>
-          <span>NIST SP 800-193</span><span>Signed firmware</span><span>Signed-update enforcement</span>
-          <span>Secure provisioning</span><span>BMC watchdog and recovery</span>
-          <span>OpenBMC</span><span>Yocto</span><span>BIOS/UEFI</span><span>CPLD/FPGA</span><span>U-Boot</span>
+          <span>Power analysis on commercial hardware</span><span>DPA / CPA key recovery</span>
+          <span>Voltage glitching</span><span>Fault injection</span><span>ChipWhisperer</span>
         </div>
       </details>
 
       <details class="pillar">
-        <summary>Hardware attacks and cryptography</summary>
-        <p class="desc">Breaking chips and crypto to find what leaks.</p>
+        <summary>Firmware root-of-trust at server scale</summary>
+        <p class="desc">Proving the boot chain holds under attack, on every server shipped.</p>
         <div class="tags">
-          <span>Side-channel analysis</span><span>DPA / CPA</span><span>ChipWhisperer</span>
-          <span>Voltage glitching</span><span>Fault injection</span><span>AES and PRESENT-80 attacks</span>
-          <span>Applied cryptanalysis</span><span>Shamir's Secret Sharing</span><span>Homomorphic encryption</span>
+          <span>BMC → BIOS → CPLD/FPGA → OS chain</span><span>Downgrade and rollback attacks</span>
+          <span>NIST SP 800-193 resiliency</span><span>TPM 2.0 attestation</span><span>Redfish / IPMI hardening</span>
         </div>
       </details>
 
       <details class="pillar">
-        <summary>Servers, datacenter, and HPC</summary>
-        <p class="desc">Large multi-socket and AI server platforms, end to end.</p>
+        <summary>Defense-grade secure communications</summary>
+        <p class="desc">Attacking and hardening custom crypto built for the military.</p>
         <div class="tags">
-          <span>AI server platforms</span><span>Intel Xeon, 2–32 sockets</span>
-          <span>Redfish</span><span>IPMI 2.0</span><span>PLDM</span><span>MCTP</span><span>NC-SI</span>
-          <span>I2C / I3C</span><span>SPI / eSPI</span><span>JTAG / UART</span><span>PCIe</span>
-          <span>VMware vSphere</span><span>Dell PowerEdge</span>
+          <span>Custom key exchange cryptanalysis</span><span>Hardware-accelerated IPsec</span>
+          <span>Encrypted voice, video, messaging</span><span>Code signing and whitelisting</span>
         </div>
       </details>
 
       <details class="pillar">
-        <summary>Network and secure communications</summary>
-        <p class="desc">Encrypted links for defense voice, video, and messaging.</p>
+        <summary>RF and ML privacy attacks</summary>
+        <p class="desc">Using machine learning to show what sensors silently reveal.</p>
         <div class="tags">
-          <span>IPsec</span><span>SSL/TLS</span><span>OpenVPN</span><span>Key exchange protocols</span>
-          <span>Hardware-accelerated IPsec</span><span>Code signing</span><span>Binary whitelisting</span>
-          <span>Wireshark</span><span>Nmap</span>
+          <span>UWB identity inference</span><span>Quaternion CNN</span>
+          <span>Power-trace activity fingerprinting</span><span>Passive-observation threat models</span>
         </div>
       </details>
 
-      <details class="pillar">
-        <summary>Security testing and automation</summary>
-        <p class="desc">Finding vulnerabilities and automating the checks.</p>
-        <div class="tags">
-          <span>Penetration testing</span><span>Black-box testing</span><span>Source code review</span>
-          <span>Burp Suite</span><span>OWASP ZAP</span><span>Nessus</span><span>Hardened Linux baselines</span>
-          <span>Python</span><span>Bash</span><span>C</span><span>Jenkins CI/CD</span>
-        </div>
-      </details>
-
-      <details class="pillar">
-        <summary>AI and ML for security</summary>
-        <p class="desc">Using machine learning to find leaks, and guarding AI systems.</p>
-        <div class="tags">
-          <span>CNN / Quaternion CNN</span><span>RF and UWB sensing</span><span>Power-trace fingerprinting</span>
-          <span>GenAI guardrails</span><span>AWS Bedrock</span><span>LLM applications</span>
-        </div>
-      </details>
-
-      {% if site.education %}<p class="label side edu-label">Education</p><p class="edu">{{ site.education }}</p>{% endif %}
+      {% if site.education %}<p class="label side">Education</p><p class="edu">{{ site.education }}</p>{% endif %}
     </header>
     <section>
       <nav class="nav">
@@ -98,50 +73,66 @@
       {{ content }}
     </section>
   </div>
+
   <script>
   document.addEventListener("DOMContentLoaded", function () {
+    var phases = [
+      { n: "Foundations", r: "2010 – 2014" },
+      { n: "Defense secure comms", r: "2014 – 2019" },
+      { n: "Server firmware security", r: "2019 – 2025" },
+      { n: "Hardware security research", r: "2024 – 2025" },
+      { n: "AI server platforms", r: "2026 –" }
+    ];
     var data = [
-      { y: "2026", m: "Aug", items: [
+      { y: "2026", o: "Celestica", p: 4, h: "Bringing an attacker's eye to AI infrastructure.", items: [
         { k: "role", w: "Aug 2026", t: "Lead Engineer, Celestica LLC", d: "Leading validation of server platforms built for AI workloads. Austin, TX." },
         { k: "research", w: "2026", t: "Published at ACM MobiCom", d: "Short paper on passive user verification for robots using UWB radio signals." }
       ], s: ["AI server platform validation", "Research publication"] },
-      { y: "2025", m: "Dec", items: [
+      { y: "2025", o: "SMU", p: 3, h: "Turned hardware attacks into a degree, a paper, and recognition.", items: [
         { k: "edu", w: "Dec 2025", t: "M.S. Cybersecurity, SMU", d: "GPA 3.87. Thesis featured in the SMU Lyle 2025 Annual Report." },
-        { k: "award", w: "Oct 2025", t: "Finalist, AWS Breaking Barriers Hackathon", d: "Built a GenAI safety layer for FirstNet first responders." },
-        { k: "research", w: "2025", t: "Power side-channel attack on a commercial robot", d: "Showed battery power traces from a production quadruped leak user activity." }
-      ], s: ["Side-channel on real devices", "Quaternion CNN", "GenAI guardrails", "AWS Bedrock"] },
-      { y: "2024", m: "Oct", items: [
+        { k: "research", w: "2025", t: "Power side-channel attack on a commercial robot", d: "Showed battery power traces from a production quadruped leak user activity." },
+        { k: "award", w: "Oct 2025", t: "Finalist, AWS Breaking Barriers Hackathon", d: "Built a GenAI safety layer for FirstNet first responders." }
+      ], s: ["Side-channel on real products", "Quaternion CNN", "GenAI guardrails"] },
+      { y: "2024", o: "SMU", p: 3, h: "Went back to school to attack hardware, not just test it.", items: [
         { k: "role", w: "Oct 2024", t: "Graduate Research Assistant, SMU MIST Labs", d: "Hardware security research on robots and edge devices." },
-        { k: "award", w: "Aug 2024", t: "1st Prize, Dallas AI Summer Program", d: "Built Code Mentor, an LLM-based programming tutor." },
-        { k: "research", w: "2024", t: "Chip key recovery and fault injection", d: "Recovered a full 80-bit PRESENT key via power analysis; bypassed a password check by voltage glitching." }
-      ], s: ["ChipWhisperer", "DPA / CPA", "Fault injection", "Applied cryptanalysis", "LLM applications"] },
-      { y: "2022", m: "Feb", items: [
+        { k: "research", w: "2024", t: "Chip key recovery and fault injection", d: "Recovered a full 80-bit PRESENT key via power analysis; bypassed a password check by voltage glitching." },
+        { k: "award", w: "Aug 2024", t: "1st Prize, Dallas AI Summer Program", d: "Built Code Mentor, an LLM-based programming tutor." }
+      ], s: ["DPA / CPA", "Fault injection", "Applied cryptanalysis"] },
+      { y: "2022", o: "Atos", p: 2, h: "Security testing became the gate every server ships through.", items: [
         { k: "role", w: "Feb 2022", t: "Promoted to BMC Firmware Security Engineer, Atos / Eviden", d: "Owned firmware security and release testing across four BullSequana platforms." },
         { k: "role", w: "2022 – 2025", t: "Security suite became the manufacturing standard", d: "Run on every server before shipping. ~20 management-plane vulnerabilities found and fixed." }
-      ], s: ["NIST SP 800-193", "TPM 2.0 attestation", "Redfish / IPMI hardening", "Jenkins CI/CD"] },
-      { y: "2019", m: "Jul", items: [
-        { k: "role", w: "Jul 2019", t: "Joined Atos / Eviden", d: "BMC firmware test engineer for BullSequana enterprise servers, up to 32 sockets." },
+      ], s: ["NIST SP 800-193", "TPM 2.0 attestation", "Redfish / IPMI hardening"] },
+      { y: "2019", o: "Atos", p: 2, h: "Moved from encrypted networks to the firmware beneath servers.", items: [
+        { k: "role", w: "Jul 2019", t: "Joined Atos / Eviden", d: "BMC firmware engineer for BullSequana enterprise servers." },
         { k: "role", w: "2019 – 2022", t: "Secure boot chain under attack", d: "Tested signed-image enforcement against wrong-key, corrupted-hash, downgrade, and rollback attacks." }
-      ], s: ["OpenBMC", "Yocto", "BIOS / UEFI", "CPLD / FPGA", "Secure boot"] },
-      { y: "2014", m: "Mar", items: [
+      ], s: ["OpenBMC", "BIOS / UEFI", "CPLD / FPGA", "Secure boot"] },
+      { y: "2014", o: "Tata Power", p: 1, h: "Started securing communications for national defense.", items: [
         { k: "role", w: "Mar 2014", t: "Joined Tata Power SED", d: "Security products engineer for indigenous defense communication platforms." },
-        { k: "edu", w: "Feb 2014", t: "PG-Diploma, IT Infrastructure Systems Security, C-DAC", d: "Bengaluru." },
-        { k: "role", w: "2014 – 2019", t: "Defense platform qualified and integrated", d: "Secure messaging platform through NCNC trials; VPN on DRDO compute with hardware IPsec." }
-      ], s: ["IPsec", "SSL/TLS", "OpenVPN", "Cryptanalysis", "Nessus", "Code signing"] },
-      { y: "2010", m: "Dec", items: [
+        { k: "role", w: "2014 – 2019", t: "Broke and hardened home-grown military crypto", d: "Attacked a custom key exchange and SSL stack; took the platform through NCNC field trials." },
+        { k: "edu", w: "Feb 2014", t: "PG-Diploma, IT Infrastructure Systems Security, C-DAC", d: "Bengaluru." }
+      ], s: ["Cryptanalysis", "IPsec", "Secure messaging", "Code signing"] },
+      { y: "2010", o: "Anna Univ.", p: 0, h: "Electronics and communication: the hardware foundation.", items: [
         { k: "edu", w: "Dec 2010", t: "B.E. Electronics and Communication, Anna University", d: "Where it started." }
       ], s: ["Electronics", "Communication systems"] }
     ];
 
     var wheel = document.getElementById("wheel");
     var detail = document.getElementById("detail");
+    var strip = document.getElementById("phases");
     if (!wheel || !detail) return;
 
     var ITEM = 64;
     var names = { role: "Role", research: "Research", award: "Award", edu: "Education" };
 
-    wheel.innerHTML = '<div class="pad"></div>' + data.map(function (d, i) {
-      return '<button class="yr" type="button"><span class="y">' + d.y + '</span><span class="m">' + d.m + '</span></button>';
+    if (strip) {
+      strip.innerHTML = phases.map(function (p) {
+        return '<div class="ph"><span class="ph-n">' + p.n + '</span><span class="ph-r">' + p.r + '</span></div>';
+      }).join("");
+    }
+    var phEls = strip ? Array.prototype.slice.call(strip.querySelectorAll(".ph")) : [];
+
+    wheel.innerHTML = '<div class="pad"></div>' + data.map(function (d) {
+      return '<button class="yr" type="button"><span class="y">' + d.y + '</span><span class="m">' + d.o + '</span></button>';
     }).join("") + '<div class="pad"></div>';
 
     var items = Array.prototype.slice.call(wheel.querySelectorAll(".yr"));
@@ -152,10 +143,13 @@
       cur = i;
       var d = data[i];
       items.forEach(function (el, j) { el.classList.toggle("active", j === i); });
+      phEls.forEach(function (el, j) { el.classList.toggle("on", j === d.p); });
       detail.classList.remove("in");
       clearTimeout(timer);
       timer = setTimeout(function () {
-        detail.innerHTML = '<p class="d-year">' + d.y + '</p>' +
+        detail.innerHTML =
+          '<p class="d-phase">' + phases[d.p].n + ' · ' + d.y + '</p>' +
+          '<p class="d-head">' + d.h + '</p>' +
           d.items.map(function (e) {
             return '<div class="ev"><i class="dot ' + e.k + '"></i><div><p class="ev-when">' + e.w + ' · ' + names[e.k] + '</p><h3>' + e.t + '</h3><p>' + e.d + '</p></div></div>';
           }).join("") +
@@ -190,6 +184,11 @@
       if (!ticking) { ticking = true; requestAnimationFrame(update); }
     }, { passive: true });
     items.forEach(function (el, i) { el.addEventListener("click", function () { go(i); }); });
+    phEls.forEach(function (el, j) {
+      el.addEventListener("click", function () {
+        for (var i = 0; i < data.length; i++) { if (data[i].p === j) { go(i); break; } }
+      });
+    });
     var up = document.getElementById("wheel-up"), down = document.getElementById("wheel-down");
     if (up) up.addEventListener("click", function () { go(cur - 1); });
     if (down) down.addEventListener("click", function () { go(cur + 1); });
