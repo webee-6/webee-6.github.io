@@ -1,0 +1,6 @@
+title: Vinobalaji Arumugam
+description: Product Security Engineer · Dallas, TX
+logo: /photo.jpg
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
