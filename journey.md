@@ -15,7 +15,12 @@ permalink: /journey/
       </div>
     </div>
     <div class="detail-card">
-      <div class="detail" id="detail" aria-live="polite"></div>
+      <div class="d-top fade" id="d-top">
+        <p class="d-phase" id="d-phase"></p>
+        <p class="d-head" id="d-head"></p>
+      </div>
+      <div class="d-body" id="detail" aria-live="polite"></div>
+      <div class="d-foot fade" id="d-foot"></div>
     </div>
   </div>
 </div>
