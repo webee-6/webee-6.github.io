@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinobalaji Arumugam | Product Security Engineer</title>
+<meta name="description" content="Product security engineer securing servers, firmware, secure communications, and edge devices from the silicon up.">
+<style>
+:root{--bg:#fafaf8;--card:#ffffff;--soft:#f1efe8;--text:#1a1a1a;--text2:#5f5e5a;--muted:#888780;--border:#e3e1da;--accent:#185FA5;--accentbg:#E6F1FB}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--card:#1f1f1f;--soft:#262626;--text:#ededed;--text2:#b4b2a9;--muted:#888780;--border:#333;--accent:#85B7EB;--accentbg:#0C447C}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:3rem 1.25rem}
+h1{font-size:2rem;font-weight:600;margin:0}
+h2{font-size:1.3rem;font-weight:600;margin:2.5rem 0 .5rem}
+.avatar{width:60px;height:60px;border-radius:50%;background:var(--accentbg);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:1.1rem}
+.head{display:flex;align-items:center;gap:16px}
+.sub{color:var(--text2);margin:0}
+.tagline{font-family:Georgia,serif;font-size:1.35rem;line-height:1.5;margin:1.5rem 0 .75rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:2rem}
+.stat{background:var(--soft);border-radius:10px;padding:1rem}
+.stat p{margin:0}.stat .l{font-size:.8rem;color:var(--muted)}.stat .n{font-size:1.6rem;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:1rem 0}
+.chip{font-size:.85rem;padding:6px 14px;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--text2);cursor:pointer}
+.chip.on{background:var(--accentbg);color:var(--accent);border-color:var(--accent)}
+.blurb{background:var(--soft);border-radius:10px;padding:1rem 1.25rem;margin-bottom:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1rem 1.25rem}
+.card .t{font-weight:600;margin:0}.card .o{font-size:.8rem;color:var(--muted);margin:0 0 .5rem}.card .d{color:var(--text2);font-size:.95rem;margin:0 0 .75rem}
+.tag{display:inline-block;font-size:.72rem;padding:2px 9px;border-radius:999px;background:var(--soft);color:var(--text2);margin:0 4px 4px 0}
+.row{display:flex;gap:16px;margin:.5rem 0}.row span:first-child{color:var(--muted);min-width:110px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:2rem}
+.links a{padding:8px 16px;border:1px solid var(--border);border-radius:8px;color:var(--text);text-decoration:none}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+footer{color:var(--muted);font-size:.8rem;margin-top:3rem}
+</style>
+</head>
+<body>
+<main>
+<div class="head">
+  <div class="avatar">VA</div>
+  <div><h1>Vinobalaji Arumugam</h1><p class="sub">Product security engineer · Dallas, TX</p></div>
+</div>
+<p class="tagline">I secure computers from the silicon up: the firmware that boots a 32-socket server, the encrypted links that carry defense communications, and the hidden signals that leak from edge devices.</p>
+<p class="sub">10+ years across Intel server platforms, defense secure communications, and hardware security research. M.S. Cybersecurity, SMU.</p>
+
+<div class="stats">
+  <div class="stat"><p class="l">Years in industry</p><p class="n">10+</p></div>
+  <div class="stat"><p class="l">Server sockets secured</p><p class="n">2–32</p></div>
+  <div class="stat"><p class="l">Releases gated</p><p class="n">50+</p></div>
+  <div class="stat"><p class="l">ML identification accuracy</p><p class="n">~98%</p></div>
+</div>
+
+<h2>Where I work</h2>
+<p class="sub">Pick an area to see the work behind it.</p>
+<div class="chips" id="chips"></div>
+<div class="blurb" id="blurb"></div>
+<div class="grid" id="grid"></div>
+
+<h2>Career path</h2>
+<div class="row"><span>2024 – 2025</span><span>Graduate research assistant, SMU MIST Labs: robot and edge-device privacy attacks</span></div>
+<div class="row"><span>2019 – 2025</span><span>Atos / Eviden: BMC firmware security for BullSequana enterprise servers</span></div>
+<div class="row"><span>2014 – 2019</span><span>Tata Power SED: security for indigenous defense communication platforms</span></div>
+
+<h2>Get in touch</h2>
+<div class="links">
+  <a href="mailto:varumugam@mail.smu.edu">Email</a>
+  <a href="https://linkedin.com/in/vinobalaji-arumugam-88514aa9" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://github.com/webee-6" target="_blank" rel="noopener">GitHub</a>
+</div>
+<footer>© 2026 Vinobalaji Arumugam</footer>
+</main>
+
+<script>
+const areas={all:["All work","Ten areas, one thread: making sure systems can trust what they run and what they say."],server:["Server platforms","Validated firmware for Intel Xeon servers from 2 to 32 sockets: BMC, BIOS, CPLD, and FPGA working together from power-on."],dc:["Datacenter","Hardened out-of-band management (Redfish, IPMI) so remote admins can control fleets without opening new doors for attackers."],hpc:["High-performance computing","Large multi-socket Xeon systems where one bad firmware image can take down a lot of compute."],edge:["Edge devices","Security on hardware that lives outside the datacenter: robots, rugged defense compute, embedded boards."],net:["Networking","IPsec, TLS, OpenVPN, NC-SI, and traffic analysis with Wireshark and Nmap."],sec:["Hardware security","Root of trust, secure boot, TPM 2.0, side-channel analysis, and fault injection."],comm:["Secure communication","Voice, video, and messaging encryption for defense users, plus threshold key sharing."],cyber:["Cybersecurity","Pentesting, code review, vulnerability discovery, and driving fixes to closure."],ml:["Machine learning","Using ML both to find leaks (CNN user identification) and to analyze side-channel signals."],ai:["Artificial intelligence","Building GenAI tools with guardrails: a safety layer for first responders and an LLM tutor."]};
+const work=[
+{t:"Secure boot across 32-socket servers",o:"Atos / Eviden",d:"Tested the full trust chain (BMC root of trust, BIOS, CPLD/FPGA, OS) against wrong-key, corrupted-hash, downgrade, and rollback attacks on four BullSequana platforms.",tags:["server","hpc","dc","sec"]},
+{t:"Firmware resiliency to NIST SP 800-193",o:"Atos / Eviden",d:"Built the protection, detection, and recovery test suite and attested TPM 2.0 and secure boot policy on every release.",tags:["server","sec","dc"]},
+{t:"Locking down the management plane",o:"Atos / Eviden",d:"Found about 20 auth and access-control issues in Redfish and IPMI, including default credentials and privilege escalation, and saw each one fixed.",tags:["dc","net","cyber"]},
+{t:"Security tests every server ships through",o:"Atos / Eviden",d:"100+ Jenkins-driven scripts became the standard check run on every server before it left manufacturing; daily security regression in 20–30 minutes.",tags:["server","dc","hpc"]},
+{t:"Encrypted comms for defense",o:"Tata Power SED",d:"Broke and validated a custom SSL stack, indigenous key exchange, and VPN for a defense messaging, voice, and video product through trial qualification.",tags:["comm","net","cyber"]},
+{t:"Trusted rugged compute platform",o:"Tata Power SED",d:"Integrated messaging and VPN onto DRDO compute with code signing, binary whitelisting, and hardware-accelerated IPsec.",tags:["edge","comm","net","sec"]},
+{t:"What a robot's battery reveals",o:"SMU research",d:"Showed that power traces from a commercial quadruped robot leak what its user is doing, extending lab side-channel methods to a real product.",tags:["edge","sec","ml"]},
+{t:"Identifying people from radio signals",o:"SMU M.S. thesis",d:"A CNN identified 15 users with about 98% accuracy from the robot's UWB data, proving passive observation is a real privacy threat.",tags:["ml","ai","edge","sec"]},
+{t:"Pulling keys out of a chip",o:"SMU coursework",d:"Recovered a full 80-bit PRESENT key with power analysis, and bypassed a password check by glitching the chip's voltage.",tags:["sec","cyber"]},
+{t:"No single holder of the key",o:"SMU project",d:"k-of-n Shamir secret sharing over homomorphic encryption, so a key can only be rebuilt when enough parties agree.",tags:["comm","sec"]},
+{t:"GenAI safety layer for first responders",o:"AWS hackathon finalist",d:"Built guardrails on AWS Bedrock for an AI assistant serving FirstNet responders.",tags:["ai","cyber"]},
+{t:"Code Mentor",o:"Dallas AI, 1st prize",d:"An LLM-based programming tutor.",tags:["ai","ml"]}];
+let cur="all";
+const chips=document.getElementById("chips"),grid=document.getElementById("grid"),blurb=document.getElementById("blurb");
+function render(){
+chips.innerHTML="";
+Object.keys(areas).forEach(k=>{const b=document.createElement("button");b.className="chip"+(k===cur?" on":"");b.textContent=areas[k][0];b.onclick=()=>{cur=k;render()};chips.appendChild(b)});
+blurb.innerHTML='<strong>'+areas[cur][0]+'.</strong> <span style="color:var(--text2)">'+areas[cur][1]+'</span>';
+grid.innerHTML=work.filter(w=>cur==="all"||w.tags.includes(cur)).map(w=>'<div class="card"><p class="t">'+w.t+'</p><p class="o">'+w.o+'</p><p class="d">'+w.d+'</p>'+w.tags.map(t=>'<span class="tag">'+areas[t][0]+'</span>').join("")+'</div>').join("");}
+render();
+</script>
+</body>
+</html>
