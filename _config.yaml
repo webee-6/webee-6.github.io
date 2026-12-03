@@ -4,7 +4,9 @@ location: Austin, TX
 email: webee6@gmail.com
 linkedin: https://linkedin.com/in/vinobalaji-arumugam-88514aa9
 github_url: https://github.com/webee-6
-bio: "Validating AI server platforms at Celestica. 11+ years in firmware security, secure boot, and hardware root-of-trust."
+bio: "I validate AI server platforms. 11+ years in firmware security, secure boot, and hardware root-of-trust."
+education: "M.S. Cybersecurity, SMU (2025) · B.E. Electronics and Communication, Anna University"
+resume: /resume.pdf
 logo: /photo.jpg
 remote_theme: pages-themes/minimal@v0.2.0
 plugins:
