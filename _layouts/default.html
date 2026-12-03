@@ -28,38 +28,50 @@
       <p class="label side">Expertise</p>
 
       <details class="pillar">
-        <summary>Side-channel and fault attacks</summary>
-        <p class="desc">Extracting secrets from power, timing, and glitches, on production devices.</p>
+        <summary>Platform security and root of trust</summary>
+        <p class="desc">Validating that servers boot, update, and authenticate securely.</p>
         <div class="tags">
-          <span>Power analysis on commercial hardware</span><span>DPA / CPA key recovery</span>
-          <span>Voltage glitching</span><span>Fault injection</span><span>ChipWhisperer</span>
+          <span>Hardware root-of-trust</span><span>PFR</span><span>Secure boot, signed images</span>
+          <span>Certificates</span><span>Secure upgrade</span><span>Firmware resilience</span>
+          <span>TPM and tamper switches</span><span>User management, secure logins</span><span>Vulnerability remediation</span>
         </div>
       </details>
 
       <details class="pillar">
-        <summary>Firmware root-of-trust at server scale</summary>
-        <p class="desc">Proving the boot chain holds under attack, on every server shipped.</p>
+        <summary>AI and HPC server validation</summary>
+        <p class="desc">End-to-end validation of servers and switches, 2 to 32 sockets.</p>
         <div class="tags">
-          <span>BMC → BIOS → CPLD/FPGA → OS chain</span><span>Downgrade and rollback attacks</span>
-          <span>NIST SP 800-193 resiliency</span><span>TPM 2.0 attestation</span><span>Redfish / IPMI hardening</span>
+          <span>OpenBMC</span><span>BIOS</span><span>FPGA / CPLD</span><span>GPU</span>
+          <span>AI workloads</span><span>Release and regression cycles</span>
+          <span>SPECpower</span><span>NVQual</span><span>iperf</span><span>Certification stress testing</span>
         </div>
       </details>
 
       <details class="pillar">
-        <summary>Defense-grade secure communications</summary>
-        <p class="desc">Attacking and hardening custom crypto built for the military.</p>
+        <summary>Secure communications and networks</summary>
+        <p class="desc">Secure messaging, voice, and mail, from lab to field trials.</p>
         <div class="tags">
-          <span>Custom key exchange cryptanalysis</span><span>Hardware-accelerated IPsec</span>
-          <span>Encrypted voice, video, messaging</span><span>Code signing and whitelisting</span>
+          <span>Indigenous key exchange validation</span><span>Unified communications</span>
+          <span>Tactical access switches</span><span>Core routers</span><span>L2 / L3 switching</span>
+          <span>VLAN</span><span>VPN</span><span>Firewalls</span><span>Thin-bandwidth testing</span>
         </div>
       </details>
 
       <details class="pillar">
-        <summary>RF and ML privacy attacks</summary>
-        <p class="desc">Using machine learning to show what sensors silently reveal.</p>
+        <summary>Automation and infrastructure</summary>
+        <p class="desc">Automating test cycles and standing up the systems they run on.</p>
         <div class="tags">
-          <span>UWB identity inference</span><span>Quaternion CNN</span>
-          <span>Power-trace activity fingerprinting</span><span>Passive-observation threat models</span>
+          <span>Python</span><span>Bash</span><span>Jenkins</span><span>VMware vCenter</span>
+          <span>KVM</span><span>RHEL</span><span>Ubuntu</span><span>Datacenter and lab management</span>
+        </div>
+      </details>
+
+      <details class="pillar">
+        <summary>Hardware security research</summary>
+        <p class="desc">Using signals and machine learning to secure robotic platforms.</p>
+        <div class="tags">
+          <span>RF sensing</span><span>ML-based user verification</span><span>Side-channel analysis</span>
+          <span>Fault injection</span><span>Quaternion CNN</span>
         </div>
       </details>
 
@@ -77,41 +89,78 @@
   <script>
   document.addEventListener("DOMContentLoaded", function () {
     var phases = [
-      { n: "Foundations", r: "2010 – 2014" },
-      { n: "Defense secure comms", r: "2014 – 2019" },
-      { n: "Server firmware security", r: "2019 – 2025" },
-      { n: "Hardware security research", r: "2024 – 2025" },
-      { n: "AI server platforms", r: "2026 –" }
+      { n: "Foundations", r: "from 2010" },
+      { n: "Telecom and secure comms", r: "from 2014" },
+      { n: "Server firmware and automation", r: "from 2019" },
+      { n: "Graduate research", r: "from 2024" },
+      { n: "AI infrastructure", r: "from 2026" }
     ];
     var data = [
-      { y: "2026", o: "Celestica", p: 4, h: "Bringing an attacker's eye to AI infrastructure.", items: [
-        { k: "role", w: "Aug 2026", t: "Lead Engineer, Celestica LLC", d: "Leading validation of server platforms built for AI workloads. Austin, TX." },
-        { k: "research", w: "2026", t: "Published at ACM MobiCom", d: "Short paper on passive user verification for robots using UWB radio signals." }
-      ], s: ["AI server platform validation", "Research publication"] },
-      { y: "2025", o: "SMU", p: 3, h: "Turned hardware attacks into a degree, a paper, and recognition.", items: [
-        { k: "edu", w: "Dec 2025", t: "M.S. Cybersecurity, SMU", d: "GPA 3.87. Thesis featured in the SMU Lyle 2025 Annual Report." },
-        { k: "research", w: "2025", t: "Power side-channel attack on a commercial robot", d: "Showed battery power traces from a production quadruped leak user activity." },
+      { y: "2026", mo: "Oct", o: "MobiCom", p: 4, h: "Research presented at a top venue, in my new home city.", items: [
+        { k: "research", w: "Oct 2026", t: "Short paper at ACM MobiCom 2026, Austin, TX", d: "Passive user verification for robots using RF signals." }
+      ], s: ["Peer-reviewed research"] },
+
+      { y: "2026", mo: "Aug", o: "Celestica", p: 4, h: "Validating the hardware AI runs on, security included.", items: [
+        { k: "role", w: "Aug 2026", t: "Lead Engineer, Celestica LLC", d: "Validating high-performance servers and switches built for AI: BMC, BIOS, GPU, and AI workloads." },
+        { k: "role", w: "Aug 2026", t: "Platform security validation", d: "Hardware root-of-trust, PFR, secure boot with signed images, certificates, and secure logins." }
+      ], s: ["AI workload validation", "GPU validation", "PFR", "Hardware root-of-trust"] },
+
+      { y: "2025", mo: "Dec", o: "SMU", p: 3, h: "Defended the thesis and graduated.", items: [
+        { k: "edu", w: "Dec 2025", t: "M.S. Cybersecurity, SMU", d: "Graduated with a 3.87 GPA." },
+        { k: "research", w: "Dec 2025", t: "Thesis: verifying users of quadruped robots", d: "Proposed verifying users from signals with machine learning, a pressing need for such platforms. Featured in the SMU Lyle 2025 Annual Report." }
+      ], s: ["ML on RF signals", "Authentication design"] },
+
+      { y: "2025", mo: "Oct", o: "AWS", p: 3, h: "Applying GenAI responsibly.", items: [
         { k: "award", w: "Oct 2025", t: "Finalist, AWS Breaking Barriers Hackathon", d: "Built a GenAI safety layer for FirstNet first responders." }
-      ], s: ["Side-channel on real products", "Quaternion CNN", "GenAI guardrails"] },
-      { y: "2024", o: "SMU", p: 3, h: "Went back to school to attack hardware, not just test it.", items: [
-        { k: "role", w: "Oct 2024", t: "Graduate Research Assistant, SMU MIST Labs", d: "Hardware security research on robots and edge devices." },
-        { k: "research", w: "2024", t: "Chip key recovery and fault injection", d: "Recovered a full 80-bit PRESENT key via power analysis; bypassed a password check by voltage glitching." },
+      ], s: ["GenAI guardrails", "AWS Bedrock"] },
+
+      { y: "2025", mo: "Aug", o: "SMU", p: 3, h: "Learned to attack hardware, hands-on.", items: [
+        { k: "edu", w: "Fall 2025", t: "Hardware Security course, SMU", d: "Recovered a full 80-bit PRESENT key via power analysis, and bypassed a password check by voltage glitching." }
+      ], s: ["Side-channel analysis", "DPA / CPA", "Fault injection", "ChipWhisperer"] },
+
+      { y: "2024", mo: "Oct", o: "SMU", p: 3, h: "From coursework to research on real robots.", items: [
+        { k: "role", w: "Oct 2024", t: "Graduate Research Assistant, SMU", d: "Research on signals and mobile devices, applied to an assembly arm and a quadruped robot." }
+      ], s: ["RF sensing", "Quaternion CNN", "Research methods"] },
+
+      { y: "2024", mo: "Aug", o: "Dallas AI", p: 3, h: "Building with AI.", items: [
         { k: "award", w: "Aug 2024", t: "1st Prize, Dallas AI Summer Program", d: "Built Code Mentor, an LLM-based programming tutor." }
-      ], s: ["DPA / CPA", "Fault injection", "Applied cryptanalysis"] },
-      { y: "2022", o: "Atos", p: 2, h: "Security testing became the gate every server ships through.", items: [
-        { k: "role", w: "Feb 2022", t: "Promoted to BMC Firmware Security Engineer, Atos / Eviden", d: "Owned firmware security and release testing across four BullSequana platforms." },
-        { k: "role", w: "2022 – 2025", t: "Security suite became the manufacturing standard", d: "Run on every server before shipping. ~20 management-plane vulnerabilities found and fixed." }
-      ], s: ["NIST SP 800-193", "TPM 2.0 attestation", "Redfish / IPMI hardening"] },
-      { y: "2019", o: "Atos", p: 2, h: "Moved from encrypted networks to the firmware beneath servers.", items: [
-        { k: "role", w: "Jul 2019", t: "Joined Atos / Eviden", d: "BMC firmware engineer for BullSequana enterprise servers." },
-        { k: "role", w: "2019 – 2022", t: "Secure boot chain under attack", d: "Tested signed-image enforcement against wrong-key, corrupted-hash, downgrade, and rollback attacks." }
-      ], s: ["OpenBMC", "BIOS / UEFI", "CPLD / FPGA", "Secure boot"] },
-      { y: "2014", o: "Tata Power", p: 1, h: "Started securing communications for national defense.", items: [
-        { k: "role", w: "Mar 2014", t: "Joined Tata Power SED", d: "Security products engineer for indigenous defense communication platforms." },
-        { k: "role", w: "2014 – 2019", t: "Broke and hardened home-grown military crypto", d: "Attacked a custom key exchange and SSL stack; took the platform through NCNC field trials." },
+      ], s: ["LLM applications"] },
+
+      { y: "2024", mo: "Jan", o: "Atos → SMU", p: 3, h: "Stepped away from industry to go deeper into security.", items: [
+        { k: "role", w: "Jan 2024", t: "Concluded at Atos after 4.5 years", d: "Moved on to pursue graduate studies full time." },
+        { k: "edu", w: "Jan 2024", t: "Started M.S. Cybersecurity, SMU (full time)", d: "Operating systems, data and network security, hardware security, AI, and AI for networking." }
+      ], s: ["Network security", "AI for networking"] },
+
+      { y: "2022", mo: "Feb", o: "Atos", p: 2, h: "Became the go-to for security issues and tough bugs.", items: [
+        { k: "role", w: "Feb 2022", t: "Promoted to Consultant, Automation Specialist", d: "Supported smooth delivery of BMC, BIOS, and FPGA images, and reproduced customer bugs in the lab." },
+        { k: "role", w: "2022 – 2024", t: "Security feature validation", d: "Firmware resilience, secure boot, user management, secure upgrade, and TPM and tamper switches." },
+        { k: "role", w: "2022 – 2024", t: "Vulnerability fixes", d: "Addressed issues raised by the security team, including Heartbleed exposure." }
+      ], s: ["Secure boot", "Firmware resilience", "TPM", "Vulnerability remediation"] },
+
+      { y: "2019", mo: "Jul", o: "Atos", p: 2, h: "Moved from networks to the firmware beneath servers.", items: [
+        { k: "role", w: "Jul 2019", t: "Associate Consultant, BMC firmware, Atos", d: "OpenBMC for high-performance servers from 2 to 32 sockets. Validated release builds and ran release cycles in PLM." },
+        { k: "role", w: "2019 – 2022", t: "Test automation", d: "Converted Bash scripts to Python and hosted automated test cycles on Jenkins with the manufacturing team." },
+        { k: "role", w: "2019 – 2022", t: "Certification stress testing", d: "Ran GPU and network stress with SPECpower, NVQual, and iperf alongside the thermal team." }
+      ], s: ["OpenBMC", "Python", "Jenkins", "Stress testing"] },
+
+      { y: "2015", mo: "Feb", o: "Tata Power", p: 1, h: "From lab to field: secure communications, end to end.", items: [
+        { k: "role", w: "Feb 2015", t: "Executive Engineer, Tata Power SED (full time)", d: "Managed vendor deliveries for secure communication projects and helped draft requirements for new ones." },
+        { k: "role", w: "2015 – 2019", t: "Security testing", d: "White-box, black-box, and functional tests; Nessus, AppScan, and memory leak scans. Validated an indigenous key exchange mechanism." },
+        { k: "role", w: "2015 – 2019", t: "Secure desktop integration", d: "Demonstrated secure messaging, voice, and mail from a standard mobile phone to a hardened desktop platform." },
+        { k: "role", w: "2015 – 2019", t: "Lab, network, and datacenter", d: "Managed the R&D lab, ran proofs of concept on tactical switches and core routers, and tested thin-bandwidth links." },
+        { k: "role", w: "2015 – 2019", t: "Customer trials and maintenance", d: "Assisted customer trials and maintained a voice recognition system." }
+      ], s: ["L2 / L3 switching", "VLAN, VPN, firewalls", "Nessus", "Unified communications"] },
+
+      { y: "2014", mo: "Mar", o: "Tata Power", p: 1, h: "First role: hands-on with servers and virtualization.", items: [
+        { k: "role", w: "Mar 2014", t: "Trainee, Telecom Products, Tata Power SED", d: "Ported the platform from KVM to VMware, the major project of the traineeship." },
+        { k: "role", w: "2014", t: "Server deployment", d: "Deployed VMware servers: OS installation, vCenter, configuration, and applications." }
+      ], s: ["KVM", "VMware vCenter", "Bash", "RHEL / Ubuntu"] },
+
+      { y: "2014", mo: "Feb", o: "C-DAC", p: 0, h: "Specialized in infrastructure security.", items: [
         { k: "edu", w: "Feb 2014", t: "PG-Diploma, IT Infrastructure Systems Security, C-DAC", d: "Bengaluru." }
-      ], s: ["Cryptanalysis", "IPsec", "Secure messaging", "Code signing"] },
-      { y: "2010", o: "Anna Univ.", p: 0, h: "Electronics and communication: the hardware foundation.", items: [
+      ], s: ["Infrastructure security"] },
+
+      { y: "2010", mo: "Dec", o: "Anna Univ.", p: 0, h: "Electronics and communication: the foundation.", items: [
         { k: "edu", w: "Dec 2010", t: "B.E. Electronics and Communication, Anna University", d: "Where it started." }
       ], s: ["Electronics", "Communication systems"] }
     ];
@@ -132,7 +181,7 @@
     var phEls = strip ? Array.prototype.slice.call(strip.querySelectorAll(".ph")) : [];
 
     wheel.innerHTML = '<div class="pad"></div>' + data.map(function (d) {
-      return '<button class="yr" type="button"><span class="y">' + d.y + '</span><span class="m">' + d.o + '</span></button>';
+      return '<button class="yr" type="button"><span class="y">' + d.y + '</span><span class="m">' + d.mo + ' · ' + d.o + '</span></button>';
     }).join("") + '<div class="pad"></div>';
 
     var items = Array.prototype.slice.call(wheel.querySelectorAll(".yr"));
@@ -148,7 +197,7 @@
       clearTimeout(timer);
       timer = setTimeout(function () {
         detail.innerHTML =
-          '<p class="d-phase">' + phases[d.p].n + ' · ' + d.y + '</p>' +
+          '<p class="d-phase">' + phases[d.p].n + ' · ' + d.mo + ' ' + d.y + '</p>' +
           '<p class="d-head">' + d.h + '</p>' +
           d.items.map(function (e) {
             return '<div class="ev"><i class="dot ' + e.k + '"></i><div><p class="ev-when">' + e.w + ' · ' + names[e.k] + '</p><h3>' + e.t + '</h3><p>' + e.d + '</p></div></div>';
