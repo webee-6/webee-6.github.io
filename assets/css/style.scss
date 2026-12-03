@@ -159,4 +159,5 @@ header .edu { font-size: 13px; color: #444; margin: 0; }
   .wheel-line { top: 96px; }
   .detail { min-height: 0; }
   .facts { grid-template-columns: 1fr; }
+  .phases { grid-template-columns: repeat(2, 1fr); }
 }
