@@ -27,10 +27,10 @@ AWS hackathon finalist: built guardrails for an AI assistant for first responder
 ## Publications
 
 **WiP: An Unobtrusive RF Sensing Solution for Passive Human-Robot Interaction Verification**
-**V. Arumugam**, Z. Deng, C. Wang. *ACM MobiCom [year]*, Work-in-Progress. [Paper](link-to-acm-page)
+**V. Arumugam**, Z. Deng, C. Wang. *ACM MobiCom 2026*, Short-Paper. [Paper]([link-to-acm-page](https://dl.acm.org/doi/10.1145/3795866.3844759))
 
 **An Unobtrusive RF Sensing Solution for Passive Human-Robot Interaction Verification**
-M.S. Thesis, Southern Methodist University, 2025. Featured in the SMU Lyle 2025 Annual Report. [Thesis](https://scholar.smu.edu/engineering_compsci_etds/52/) · [Code](https://github.com/webee-6/Quadruped-User-Identification)
+M.S. Thesis, Southern Methodist University, 2025. Featured in the SMU Lyle 2025 Annual Report.
 
 ## Experience
 
