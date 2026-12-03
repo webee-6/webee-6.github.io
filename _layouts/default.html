@@ -94,6 +94,108 @@
       {{ content }}
     </section>
   </div>
-  <script src="{{ '/assets/js/journey.js' | relative_url }}" defer></script>
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var data = [
+      { y: "2026", m: "Aug", items: [
+        { k: "role", w: "Aug 2026", t: "Lead Engineer, Celestica LLC", d: "Leading validation of server platforms built for AI workloads. Austin, TX." },
+        { k: "research", w: "2026", t: "Published at ACM MobiCom", d: "Short paper on passive user verification for robots using UWB radio signals." }
+      ], s: ["AI server platform validation", "Research publication"] },
+      { y: "2025", m: "Dec", items: [
+        { k: "edu", w: "Dec 2025", t: "M.S. Cybersecurity, SMU", d: "GPA 3.87. Thesis featured in the SMU Lyle 2025 Annual Report." },
+        { k: "award", w: "Oct 2025", t: "Finalist, AWS Breaking Barriers Hackathon", d: "Built a GenAI safety layer for FirstNet first responders." },
+        { k: "research", w: "2025", t: "Power side-channel attack on a commercial robot", d: "Showed battery power traces from a production quadruped leak user activity." }
+      ], s: ["Side-channel on real devices", "Quaternion CNN", "GenAI guardrails", "AWS Bedrock"] },
+      { y: "2024", m: "Oct", items: [
+        { k: "role", w: "Oct 2024", t: "Graduate Research Assistant, SMU MIST Labs", d: "Hardware security research on robots and edge devices." },
+        { k: "award", w: "Aug 2024", t: "1st Prize, Dallas AI Summer Program", d: "Built Code Mentor, an LLM-based programming tutor." },
+        { k: "research", w: "2024", t: "Chip key recovery and fault injection", d: "Recovered a full 80-bit PRESENT key via power analysis; bypassed a password check by voltage glitching." }
+      ], s: ["ChipWhisperer", "DPA / CPA", "Fault injection", "Applied cryptanalysis", "LLM applications"] },
+      { y: "2022", m: "Feb", items: [
+        { k: "role", w: "Feb 2022", t: "Promoted to BMC Firmware Security Engineer, Atos / Eviden", d: "Owned firmware security and release testing across four BullSequana platforms." },
+        { k: "role", w: "2022 – 2025", t: "Security suite became the manufacturing standard", d: "Run on every server before shipping. ~20 management-plane vulnerabilities found and fixed." }
+      ], s: ["NIST SP 800-193", "TPM 2.0 attestation", "Redfish / IPMI hardening", "Jenkins CI/CD"] },
+      { y: "2019", m: "Jul", items: [
+        { k: "role", w: "Jul 2019", t: "Joined Atos / Eviden", d: "BMC firmware test engineer for BullSequana enterprise servers, up to 32 sockets." },
+        { k: "role", w: "2019 – 2022", t: "Secure boot chain under attack", d: "Tested signed-image enforcement against wrong-key, corrupted-hash, downgrade, and rollback attacks." }
+      ], s: ["OpenBMC", "Yocto", "BIOS / UEFI", "CPLD / FPGA", "Secure boot"] },
+      { y: "2014", m: "Mar", items: [
+        { k: "role", w: "Mar 2014", t: "Joined Tata Power SED", d: "Security products engineer for indigenous defense communication platforms." },
+        { k: "edu", w: "Feb 2014", t: "PG-Diploma, IT Infrastructure Systems Security, C-DAC", d: "Bengaluru." },
+        { k: "role", w: "2014 – 2019", t: "Defense platform qualified and integrated", d: "Secure messaging platform through NCNC trials; VPN on DRDO compute with hardware IPsec." }
+      ], s: ["IPsec", "SSL/TLS", "OpenVPN", "Cryptanalysis", "Nessus", "Code signing"] },
+      { y: "2010", m: "Dec", items: [
+        { k: "edu", w: "Dec 2010", t: "B.E. Electronics and Communication, Anna University", d: "Where it started." }
+      ], s: ["Electronics", "Communication systems"] }
+    ];
+
+    var wheel = document.getElementById("wheel");
+    var detail = document.getElementById("detail");
+    if (!wheel || !detail) return;
+
+    var ITEM = 64;
+    var names = { role: "Role", research: "Research", award: "Award", edu: "Education" };
+
+    wheel.innerHTML = '<div class="pad"></div>' + data.map(function (d, i) {
+      return '<button class="yr" type="button"><span class="y">' + d.y + '</span><span class="m">' + d.m + '</span></button>';
+    }).join("") + '<div class="pad"></div>';
+
+    var items = Array.prototype.slice.call(wheel.querySelectorAll(".yr"));
+    var cur = -1, ticking = false, timer = null;
+
+    function show(i) {
+      if (i === cur) return;
+      cur = i;
+      var d = data[i];
+      items.forEach(function (el, j) { el.classList.toggle("active", j === i); });
+      detail.classList.remove("in");
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        detail.innerHTML = '<p class="d-year">' + d.y + '</p>' +
+          d.items.map(function (e) {
+            return '<div class="ev"><i class="dot ' + e.k + '"></i><div><p class="ev-when">' + e.w + ' · ' + names[e.k] + '</p><h3>' + e.t + '</h3><p>' + e.d + '</p></div></div>';
+          }).join("") +
+          '<p class="label">Skills gained</p><div class="tags">' +
+          d.s.map(function (x) { return '<span>' + x + '</span>'; }).join("") + '</div>';
+        detail.classList.add("in");
+      }, 180);
+    }
+
+    function update() {
+      ticking = false;
+      var c = wheel.scrollTop + wheel.clientHeight / 2;
+      var best = 0, bestDist = 1e9;
+      items.forEach(function (el, i) {
+        var mid = el.offsetTop + el.offsetHeight / 2;
+        var off = (mid - c) / ITEM;
+        var a = Math.abs(off);
+        if (a < bestDist) { bestDist = a; best = i; }
+        el.style.opacity = Math.max(0.15, 1 - a * 0.3).toFixed(2);
+        el.style.transform = "rotateX(" + (-off * 20).toFixed(1) + "deg) scale(" + Math.max(0.72, 1 - a * 0.1).toFixed(2) + ")";
+      });
+      show(best);
+    }
+
+    function go(i) {
+      i = Math.max(0, Math.min(items.length - 1, i));
+      var el = items[i];
+      wheel.scrollTo({ top: el.offsetTop + el.offsetHeight / 2 - wheel.clientHeight / 2, behavior: "smooth" });
+    }
+
+    wheel.addEventListener("scroll", function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    items.forEach(function (el, i) { el.addEventListener("click", function () { go(i); }); });
+    var up = document.getElementById("wheel-up"), down = document.getElementById("wheel-down");
+    if (up) up.addEventListener("click", function () { go(cur - 1); });
+    if (down) down.addEventListener("click", function () { go(cur + 1); });
+    wheel.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown") { e.preventDefault(); go(cur + 1); }
+      if (e.key === "ArrowUp") { e.preventDefault(); go(cur - 1); }
+    });
+
+    update();
+  });
+  </script>
 </body>
 </html>
