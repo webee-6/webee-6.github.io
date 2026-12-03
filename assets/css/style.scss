@@ -69,6 +69,43 @@ section { float: none; width: auto; flex: 1; padding: 56px 64px; }
 .job span { font-size: 13px; color: #555; }
 .job .yr { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6b6b6b; white-space: nowrap; }
 
+.intro { font-size: 18px; line-height: 1.6; color: #222; margin: 0 0 48px; max-width: 640px; }
+
+.label.side { margin: 8px 0 8px; }
+.edu-label { margin-top: 28px !important; }
+
+.pillar { border-top: 1px solid #eee; padding: 10px 0; }
+.pillar:last-of-type { border-bottom: 1px solid #eee; }
+.pillar summary {
+  cursor: pointer; list-style: none; display: flex; justify-content: space-between;
+  font-size: 14px; font-weight: 600; color: #111;
+}
+.pillar summary::-webkit-details-marker { display: none; }
+.pillar summary::after { content: "+"; font-family: 'IBM Plex Mono', monospace; color: #888; }
+.pillar[open] summary::after { content: "−"; }
+.pillar .desc { font-size: 13px; color: #555; margin: 6px 0 8px; }
+.pillar .tags { gap: 6px; }
+.pillar .tags span { font-size: 12px; padding: 3px 9px; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: #555; margin: 0 0 12px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 2px solid; margin-right: 6px; vertical-align: -1px; }
+
+.timeline { max-height: 560px; overflow-y: auto; border: 1px solid #eee; border-radius: 10px; padding: 24px 20px 24px 16px; }
+.tl { position: relative; margin-left: 8px; padding: 0 0 24px 26px; border-left: 2px solid #e5e5e5; }
+.tl:last-child { padding-bottom: 0; border-left-color: transparent; }
+.tl::before {
+  content: ""; position: absolute; left: -8px; top: 3px; width: 10px; height: 10px;
+  border-radius: 50%; background: #fff; border: 2px solid #888;
+}
+.tl.role::before, .legend .role { border-color: #2457d6; }
+.tl.research::before, .legend .research { border-color: #a32d2d; }
+.tl.award::before, .legend .award { border-color: #ba7517; }
+.tl.edu::before, .legend .edu { border-color: #0f6e56; }
+.tl .when { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6b6b6b; margin: 0 0 2px; }
+.tl h3 { font-size: 15px; margin: 0 0 4px; line-height: 1.4; }
+.tl p { font-size: 14px; color: #444; margin: 0; }
+
+
 @media (max-width: 860px) {
   .wrapper { display: block; }
   header { position: static; height: auto; width: auto; border-right: none; border-bottom: 1px solid #eee; padding: 32px 24px; }
