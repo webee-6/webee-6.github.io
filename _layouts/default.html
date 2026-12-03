@@ -15,6 +15,7 @@
     <header>
       {% if site.logo %}<img src="{{ site.logo | relative_url }}" alt="{{ site.title }}">{% endif %}
       <h1>{{ site.title }}</h1>
+      <p class="tagline">{{ site.tagline }}</p>
       <p class="role">{{ site.description }}</p>
       <p class="location">{{ site.location }}</p>
       <p class="links">
@@ -23,8 +24,71 @@
         <a href="{{ site.github_url }}" target="_blank" rel="noopener">GitHub</a>
       </p>
       {% if site.resume %}<p><a class="cta" href="{{ site.resume | relative_url }}" target="_blank" rel="noopener">Download resume</a></p>{% endif %}
-      <p class="bio">{{ site.bio }}</p>
-      {% if site.education %}<p class="label side">Education</p><p class="edu">{{ site.education }}</p>{% endif %}
+
+      <p class="label side">Expertise</p>
+
+      <details class="pillar">
+        <summary>Platform and firmware security</summary>
+        <p class="desc">Making sure servers only boot and run trusted code.</p>
+        <div class="tags">
+          <span>Secure boot chain</span><span>Hardware root-of-trust</span><span>TPM 2.0</span>
+          <span>NIST SP 800-193</span><span>Signed firmware</span><span>Signed-update enforcement</span>
+          <span>Secure provisioning</span><span>BMC watchdog and recovery</span>
+          <span>OpenBMC</span><span>Yocto</span><span>BIOS/UEFI</span><span>CPLD/FPGA</span><span>U-Boot</span>
+        </div>
+      </details>
+
+      <details class="pillar">
+        <summary>Hardware attacks and cryptography</summary>
+        <p class="desc">Breaking chips and crypto to find what leaks.</p>
+        <div class="tags">
+          <span>Side-channel analysis</span><span>DPA / CPA</span><span>ChipWhisperer</span>
+          <span>Voltage glitching</span><span>Fault injection</span><span>AES and PRESENT-80 attacks</span>
+          <span>Applied cryptanalysis</span><span>Shamir's Secret Sharing</span><span>Homomorphic encryption</span>
+        </div>
+      </details>
+
+      <details class="pillar">
+        <summary>Servers, datacenter, and HPC</summary>
+        <p class="desc">Large multi-socket and AI server platforms, end to end.</p>
+        <div class="tags">
+          <span>AI server platforms</span><span>Intel Xeon, 2–32 sockets</span>
+          <span>Redfish</span><span>IPMI 2.0</span><span>PLDM</span><span>MCTP</span><span>NC-SI</span>
+          <span>I2C / I3C</span><span>SPI / eSPI</span><span>JTAG / UART</span><span>PCIe</span>
+          <span>VMware vSphere</span><span>Dell PowerEdge</span>
+        </div>
+      </details>
+
+      <details class="pillar">
+        <summary>Network and secure communications</summary>
+        <p class="desc">Encrypted links for defense voice, video, and messaging.</p>
+        <div class="tags">
+          <span>IPsec</span><span>SSL/TLS</span><span>OpenVPN</span><span>Key exchange protocols</span>
+          <span>Hardware-accelerated IPsec</span><span>Code signing</span><span>Binary whitelisting</span>
+          <span>Wireshark</span><span>Nmap</span>
+        </div>
+      </details>
+
+      <details class="pillar">
+        <summary>Security testing and automation</summary>
+        <p class="desc">Finding vulnerabilities and automating the checks.</p>
+        <div class="tags">
+          <span>Penetration testing</span><span>Black-box testing</span><span>Source code review</span>
+          <span>Burp Suite</span><span>OWASP ZAP</span><span>Nessus</span><span>Hardened Linux baselines</span>
+          <span>Python</span><span>Bash</span><span>C</span><span>Jenkins CI/CD</span>
+        </div>
+      </details>
+
+      <details class="pillar">
+        <summary>AI and ML for security</summary>
+        <p class="desc">Using machine learning to find leaks, and guarding AI systems.</p>
+        <div class="tags">
+          <span>CNN / Quaternion CNN</span><span>RF and UWB sensing</span><span>Power-trace fingerprinting</span>
+          <span>GenAI guardrails</span><span>AWS Bedrock</span><span>LLM applications</span>
+        </div>
+      </details>
+
+      {% if site.education %}<p class="label side edu-label">Education</p><p class="edu">{{ site.education }}</p>{% endif %}
     </header>
     <section>
       {{ content }}
