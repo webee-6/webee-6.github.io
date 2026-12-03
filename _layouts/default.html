@@ -185,25 +185,43 @@
     var items = Array.prototype.slice.call(wheel.querySelectorAll(".yr"));
     var cur = -1, ticking = false, timer = null;
 
+    var SHOW_SKILLS = true;
+    var dTop = document.getElementById("d-top");
+    var dPhase = document.getElementById("d-phase");
+    var dHead = document.getElementById("d-head");
+    var dFoot = document.getElementById("d-foot");
+
     function show(i) {
       if (i === cur) return;
       cur = i;
       var d = data[i];
       items.forEach(function (el, j) { el.classList.toggle("active", j === i); });
       phEls.forEach(function (el, j) { el.classList.toggle("on", j === d.p); });
-      detail.classList.remove("in");
+
+      if (dTop) dTop.classList.add("fade");
+      if (dFoot) dFoot.classList.add("fade");
+      detail.innerHTML = "";
       clearTimeout(timer);
+
       timer = setTimeout(function () {
-        detail.innerHTML =
-          '<p class="d-phase">' + phases[d.p].n + ' · ' + d.mo + ' ' + d.y + '</p>' +
-          '<p class="d-head">' + d.h + '</p>' +
-          d.items.map(function (e) {
-            return '<div class="ev"><i class="dot ' + e.k + '"></i><div><p class="ev-when">' + e.w + ' · ' + names[e.k] + '</p><h3>' + e.t + '</h3><p>' + e.d + '</p></div></div>';
-          }).join("") +
-          '<p class="label">Skills gained</p><div class="tags">' +
-          d.s.map(function (x) { return '<span>' + x + '</span>'; }).join("") + '</div>';
-        detail.classList.add("in");
-      }, 180);
+        if (dPhase) dPhase.textContent = phases[d.p].n + " · " + d.mo + " " + d.y;
+        if (dHead) dHead.textContent = d.h;
+        if (dTop) dTop.classList.remove("fade");
+
+        detail.innerHTML = d.items.map(function (e, n) {
+          return '<div class="ev" style="animation-delay:' + (n * 90) + 'ms"><i class="dot ' + e.k + '"></i><div><p class="ev-when">' + e.w + ' · ' + names[e.k] + '</p><h3>' + e.t + '</h3><p>' + e.d + '</p></div></div>';
+        }).join("");
+
+        if (dFoot) {
+          if (SHOW_SKILLS) {
+            dFoot.innerHTML = '<p class="label">Skills gained</p><div class="tags">' +
+              d.s.map(function (x) { return '<span>' + x + '</span>'; }).join("") + '</div>';
+            dFoot.classList.remove("fade");
+          } else {
+            dFoot.style.display = "none";
+          }
+        }
+      }, 160);
     }
 
     function update() {
