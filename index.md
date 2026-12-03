@@ -73,4 +73,3 @@ layout: default
   </div>
 </div>
 
-<script src="{{ '/assets/js/journey.js' | relative_url }}"></script>
