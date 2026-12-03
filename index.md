@@ -21,7 +21,7 @@ layout: default
 <div class="block">
   <p class="label">Publications</p>
   <p class="pub"><a href="https://dl.acm.org/doi/10.1145/3795866.3844759" target="_blank" rel="noopener">WiP: An Unobtrusive RF Sensing Solution for Passive Human-Robot Interaction Verification</a><span><strong>V. Arumugam</strong>, Z. Deng, C. Wang · ACM MobiCom 2026, Austin, TX · Short paper</span></p>
-  <p class="pub"><a href="https://scholar.smu.edu/engineering_compsci_etds/52/" target="_blank" rel="noopener">M.S. Thesis on the same work</a><span>SMU, 2025 · Featured in the SMU Lyle 2025 Annual Report · <a href="https://github.com/webee-6/Quadruped-User-Identification" target="_blank" rel="noopener">Code</a></span></p>
+  <p class="pub"><a href="https://scholar.smu.edu/engineering_compsci_etds/52/" target="_blank" rel="noopener">M.S. Thesis : An unobtrusive RF Sensing Solution For Passive Human-Robot Interaction Verification</a><span>SMU, 2025 · Featured in the SMU Lyle 2025 Annual Report · <a href="https://github.com/webee-6/Quadruped-User-Identification" target="_blank" rel="noopener">Code</a></span></p>
 </div>
 
 <p class="more"><a href="{{ '/journey/' | relative_url }}">See the full journey →</a></p>
