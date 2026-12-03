@@ -1,0 +1,53 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+body { padding: 0; overflow: hidden; }
+
+.wrapper {
+  display: flex;
+  width: auto;
+  max-width: 1100px;
+  height: 100vh;
+  margin: 0 auto;
+}
+
+header {
+  position: static;
+  float: none;
+  width: 300px;
+  flex-shrink: 0;
+  padding: 50px 40px;
+  border-right: 1px solid #e5e5e5;
+  overflow-y: auto;
+}
+
+header img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+
+header h1 { font-size: 24px; margin-bottom: 4px; }
+header .role { color: #727272; margin-bottom: 24px; }
+
+.contact { list-style: none; padding: 0; margin: 0; }
+.contact li { margin-bottom: 8px; font-size: 14px; word-break: break-word; }
+
+section {
+  float: none;
+  width: auto;
+  flex: 1;
+  padding: 50px 60px;
+  overflow-y: auto;
+}
+
+@media (max-width: 860px) {
+  body { overflow: auto; }
+  .wrapper { display: block; height: auto; }
+  header { width: auto; border-right: none; border-bottom: 1px solid #e5e5e5; padding: 30px 24px; }
+  section { padding: 30px 24px; overflow: visible; }
+}
