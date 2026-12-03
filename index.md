@@ -60,97 +60,17 @@ layout: default
     <span><i class="award"></i>Award</span>
     <span><i class="edu"></i>Education</span>
   </div>
-  <div class="timeline">
-
-    <div class="tl role">
-      <p class="when">Aug 2026</p>
-      <h3>Lead Engineer, Celestica LLC</h3>
-      <p>Leading validation of server platforms built for AI workloads. Austin, TX.</p>
+  <div class="journey">
+    <div class="wheel-wrap">
+      <div class="wheel" id="wheel" tabindex="0" aria-label="Career years, use arrow keys to move"></div>
+      <div class="wheel-line"></div>
+      <div class="wheel-btns">
+        <button id="wheel-up" type="button">↑ Newer</button>
+        <button id="wheel-down" type="button">Older ↓</button>
+      </div>
     </div>
-
-    <div class="tl research">
-      <p class="when">2026</p>
-      <h3>Published at ACM MobiCom</h3>
-      <p>Short paper on passive user verification for robots using UWB radio signals.</p>
-    </div>
-
-    <div class="tl edu">
-      <p class="when">Dec 2025</p>
-      <h3>M.S. Cybersecurity, SMU</h3>
-      <p>GPA 3.87. Thesis featured in the SMU Lyle 2025 Annual Report for hardware-level robotic security.</p>
-    </div>
-
-    <div class="tl award">
-      <p class="when">Oct 2025</p>
-      <h3>Finalist, AWS Breaking Barriers Hackathon</h3>
-      <p>Built a GenAI safety layer for FirstNet first responders on AWS Bedrock.</p>
-    </div>
-
-    <div class="tl research">
-      <p class="when">2025</p>
-      <h3>Power side-channel attack on a commercial robot</h3>
-      <p>Extended lab methods to a production quadruped, showing battery power traces leak user activity.</p>
-    </div>
-
-    <div class="tl role">
-      <p class="when">Oct 2024</p>
-      <h3>Graduate Research Assistant, SMU MIST Labs</h3>
-      <p>Hardware security research on robots and edge devices. Built a CNN identifying users with ~98% accuracy.</p>
-    </div>
-
-    <div class="tl award">
-      <p class="when">Aug 2024</p>
-      <h3>1st Prize, Dallas AI Summer Program</h3>
-      <p>Built Code Mentor, an LLM-based programming tutor.</p>
-    </div>
-
-    <div class="tl research">
-      <p class="when">2024 – 2025</p>
-      <h3>Chip key recovery and fault injection</h3>
-      <p>Recovered a full 80-bit PRESENT key via power analysis; bypassed a password check by voltage glitching.</p>
-    </div>
-
-    <div class="tl role">
-      <p class="when">Feb 2022</p>
-      <h3>Promoted to BMC Firmware Security Engineer, Atos / Eviden</h3>
-      <p>Owned firmware security and release testing across four BullSequana platforms; gated 50+ sprint releases.</p>
-    </div>
-
-    <div class="tl role">
-      <p class="when">2019 – 2025</p>
-      <h3>Security suite became the manufacturing standard</h3>
-      <p>100+ automation scripts run on every BullSequana server before shipping; ~20 management-plane vulnerabilities found and fixed.</p>
-    </div>
-
-    <div class="tl role">
-      <p class="when">Jul 2019</p>
-      <h3>Joined Atos / Eviden</h3>
-      <p>BMC firmware test engineer for BullSequana enterprise servers. Bengaluru.</p>
-    </div>
-
-    <div class="tl role">
-      <p class="when">2014 – 2019</p>
-      <h3>Defense platform qualified and integrated</h3>
-      <p>Took a secure messaging platform through NCNC trial qualification; integrated VPN onto DRDO compute with hardware IPsec.</p>
-    </div>
-
-    <div class="tl role">
-      <p class="when">Mar 2014</p>
-      <h3>Joined Tata Power SED</h3>
-      <p>Security products engineer for indigenous defense communication platforms.</p>
-    </div>
-
-    <div class="tl edu">
-      <p class="when">Feb 2014</p>
-      <h3>PG-Diploma, IT Infrastructure Systems Security, C-DAC</h3>
-      <p>Bengaluru.</p>
-    </div>
-
-    <div class="tl edu">
-      <p class="when">Dec 2010</p>
-      <h3>B.E. Electronics and Communication, Anna University</h3>
-      <p>Where it started.</p>
-    </div>
-
+    <div class="detail" id="detail" aria-live="polite"></div>
   </div>
 </div>
+
+<script src="{{ '/assets/js/journey.js' | relative_url }}"></script>
