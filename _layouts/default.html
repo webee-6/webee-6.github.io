@@ -30,75 +30,54 @@
       <details class="pillar">
         <summary>Platform security and root of trust</summary>
         <p class="desc">Validating that servers boot, update, and authenticate securely.</p>
-        <div class="proof">
-          <p class="proof-h">Where I've done this</p>
-          <a href="{{ '/journey/' | relative_url }}#2026-aug"><span>Celestica · 2026</span>Root-of-trust, PFR, and signed-image secure boot on AI servers</a>
-          <a href="{{ '/journey/' | relative_url }}#2022-feb"><span>Atos · 2022 – 2024</span>Secure boot, firmware resilience, TPM and tamper validation; fixed Heartbleed exposure</a>
-        </div>
         <div class="tags">
           <span>Hardware root-of-trust</span><span>PFR</span><span>Secure boot, signed images</span>
           <span>Certificates</span><span>Secure upgrade</span><span>Firmware resilience</span>
-          <span>TPM and tamper switches</span><span>User management, secure logins</span><span>Vulnerability remediation</span>
+          <span>TPM and tamper switches</span><span>Secure logins</span><span>Vulnerability remediation</span>
         </div>
+        <a class="see" href="{{ '/expertise/' | relative_url }}#platform">See the proof →</a>
       </details>
 
       <details class="pillar">
         <summary>AI and HPC server validation</summary>
         <p class="desc">End-to-end validation of servers and switches, 2 to 32 sockets.</p>
-        <div class="proof">
-          <p class="proof-h">Where I've done this</p>
-          <a href="{{ '/journey/' | relative_url }}#2026-aug"><span>Celestica · 2026</span>BMC, BIOS, GPU, and AI workload validation on AI servers and switches</a>
-          <a href="{{ '/journey/' | relative_url }}#2019-jul"><span>Atos · 2019 – 2024</span>OpenBMC releases on 2–32 socket HPC servers; SPECpower and NVQual stress</a>
-        </div>
         <div class="tags">
           <span>OpenBMC</span><span>BIOS</span><span>FPGA / CPLD</span><span>GPU</span>
           <span>AI workloads</span><span>Release and regression cycles</span>
-          <span>SPECpower</span><span>NVQual</span><span>iperf</span><span>Certification stress testing</span>
+          <span>SPECpower</span><span>NVQual</span><span>iperf</span>
         </div>
+        <a class="see" href="{{ '/expertise/' | relative_url }}#servers">See the proof →</a>
       </details>
 
       <details class="pillar">
         <summary>Secure communications and networks</summary>
         <p class="desc">Secure messaging, voice, and mail, from lab to field trials.</p>
-        <div class="proof">
-          <p class="proof-h">Where I've done this</p>
-          <a href="{{ '/journey/' | relative_url }}#2015-feb"><span>Tata Power SED · 2015 – 2019</span>Validated an indigenous key exchange; secure messaging from phone to hardened desktop</a>
-          <a href="{{ '/journey/' | relative_url }}#2015-feb"><span>Tata Power SED · 2015 – 2019</span>Ran the R&amp;D network; proofs of concept on tactical switches and core routers</a>
-        </div>
         <div class="tags">
-          <span>Indigenous key exchange validation</span><span>Unified communications</span>
-          <span>Tactical access switches</span><span>Core routers</span><span>L2 / L3 switching</span>
-          <span>VLAN</span><span>VPN</span><span>Firewalls</span><span>Thin-bandwidth testing</span>
+          <span>Key exchange validation</span><span>Unified communications</span>
+          <span>Tactical switches</span><span>Core routers</span><span>L2 / L3 switching</span>
+          <span>VLAN</span><span>VPN</span><span>Firewalls</span>
         </div>
+        <a class="see" href="{{ '/expertise/' | relative_url }}#comms">See the proof →</a>
       </details>
 
       <details class="pillar">
         <summary>Automation and infrastructure</summary>
         <p class="desc">Automating test cycles and standing up the systems they run on.</p>
-        <div class="proof">
-          <p class="proof-h">Where I've done this</p>
-          <a href="{{ '/journey/' | relative_url }}#2019-jul"><span>Atos · 2019 – 2024</span>Converted Bash to Python; automated test cycles on Jenkins</a>
-          <a href="{{ '/journey/' | relative_url }}#2014-mar"><span>Tata Power SED · 2014</span>Ported the platform from KVM to VMware; deployed vCenter servers</a>
-        </div>
         <div class="tags">
           <span>Python</span><span>Bash</span><span>Jenkins</span><span>VMware vCenter</span>
-          <span>KVM</span><span>RHEL</span><span>Ubuntu</span><span>Datacenter and lab management</span>
+          <span>KVM</span><span>RHEL</span><span>Ubuntu</span>
         </div>
+        <a class="see" href="{{ '/expertise/' | relative_url }}#automation">See the proof →</a>
       </details>
 
       <details class="pillar">
         <summary>Hardware security research</summary>
         <p class="desc">Using signals and machine learning to secure robotic platforms.</p>
-        <div class="proof">
-          <p class="proof-h">Where I've done this</p>
-          <a href="{{ '/journey/' | relative_url }}#2026-oct"><span>ACM MobiCom · 2026</span>Published RF-based user verification for robots</a>
-          <a href="{{ '/journey/' | relative_url }}#2025-dec"><span>SMU thesis · 2025</span>Verifying quadruped robot users with ML on signals</a>
-          <a href="{{ '/journey/' | relative_url }}#2025-aug"><span>SMU · 2025</span>80-bit key recovery via power analysis; voltage glitching</a>
-        </div>
         <div class="tags">
           <span>RF sensing</span><span>ML-based user verification</span><span>Side-channel analysis</span>
           <span>Fault injection</span><span>Quaternion CNN</span>
         </div>
+        <a class="see" href="{{ '/expertise/' | relative_url }}#research">See the proof →</a>
       </details>
       
       {% if site.education %}
@@ -111,6 +90,7 @@
     <section>
       <nav class="nav">
         <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="on"{% endif %}>Overview</a>
+        <a href="{{ '/expertise/' | relative_url }}" {% if page.url == '/expertise/' %}class="on"{% endif %}>Expertise</a>
         <a href="{{ '/journey/' | relative_url }}" {% if page.url == '/journey/' %}class="on"{% endif %}>Journey</a>
       </nav>
       {{ content }}
@@ -306,6 +286,29 @@
     goHash(false);
 
     update();
+  });
+  </script>
+    <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var panels = document.querySelectorAll(".xpanel");
+    var tabs = document.querySelectorAll(".xtab");
+    if (!panels.length) return;
+    function pick(id) {
+      var found = false;
+      panels.forEach(function (p) { if (p.id === "x-" + id) found = true; });
+      if (!found) id = "platform";
+      panels.forEach(function (p) { p.classList.toggle("on", p.id === "x-" + id); });
+      tabs.forEach(function (t) { t.classList.toggle("on", t.getAttribute("data-x") === id); });
+    }
+    tabs.forEach(function (t) {
+      t.addEventListener("click", function () {
+        var id = t.getAttribute("data-x");
+        history.replaceState(null, "", "#" + id);
+        pick(id);
+      });
+    });
+    window.addEventListener("hashchange", function () { pick(location.hash.slice(1)); });
+    pick(location.hash.slice(1));
   });
   </script>
 </body>
