@@ -85,29 +85,29 @@
       {{ content }}
     </section>
   </div>
-
   <script>
   document.addEventListener("DOMContentLoaded", function () {
     var phases = [
-      { n: "Foundations", r: "from 2010" },
-      { n: "Telecom and secure comms", r: "from 2014" },
-      { n: "Server firmware and automation", r: "from 2019" },
-      { n: "Graduate research", r: "from 2024" },
-      { n: "AI infrastructure", r: "from 2026" }
+      "Foundations",
+      "Telecom and secure comms",
+      "Server firmware and automation",
+      "Graduate research",
+      "AI infrastructure"
     ];
+
     var data = [
       { y: "2026", mo: "Oct", o: "MobiCom", p: 4, h: "Research presented at a top venue, in my new home city.", items: [
         { k: "research", w: "Oct 2026", t: "Short paper at ACM MobiCom 2026, Austin, TX", d: "Passive user verification for robots using RF signals." }
       ], s: ["Peer-reviewed research"] },
 
       { y: "2026", mo: "Aug", o: "Celestica", p: 4, h: "Validating the hardware AI runs on, security included.", items: [
-        { k: "work", w: "Aug 2026", t: "Lead Engineer, Celestica LLC", d: "Validating high-performance servers and switches built for AI: BMC, BIOS, GPU, and AI workloads." },
+        { k: "role", w: "Aug 2026", t: "Lead Engineer, Celestica LLC", d: "Validating high-performance servers and switches built for AI: BMC, BIOS, GPU, and AI workloads." },
         { k: "work", w: "Aug 2026", t: "Platform security validation", d: "Hardware root-of-trust, PFR, secure boot with signed images, certificates, and secure logins." }
       ], s: ["Hardware root-of-trust", "PFR", "AI workload validation"] },
 
       { y: "2025", mo: "Dec", o: "SMU", p: 3, h: "Defended the thesis and graduated.", items: [
         { k: "edu", w: "Dec 2025", t: "M.S. Cybersecurity, SMU", d: "Graduated with a 3.87 GPA." },
-        { k: "research", w: "Dec 2025", t: "Thesis: verifying users of quadruped robots", d: "Proposed verifying users from signals with machine learning, a pressing need for such platforms. Featured in the SMU Lyle 2025 Annual Report." }
+        { k: "research", w: "Dec 2025", t: "Thesis: verifying users of quadruped robots", d: "Proposed verifying users from signals with machine learning. Featured in the SMU Lyle 2025 Annual Report." }
       ], s: ["ML on RF signals", "Authentication design"] },
 
       { y: "2025", mo: "Oct", o: "AWS", p: 3, h: "Applying GenAI responsibly.", items: [
@@ -116,10 +116,10 @@
 
       { y: "2025", mo: "Aug", o: "SMU", p: 3, h: "Learned to attack hardware, hands-on.", items: [
         { k: "edu", w: "Fall 2025", t: "Hardware Security course, SMU", d: "Recovered a full 80-bit PRESENT key via power analysis, and bypassed a password check by voltage glitching." }
-      ], s: ["Side-channel analysis", "DPA / CPA", "Fault injection", "ChipWhisperer"] },
+      ], s: ["Side-channel analysis", "Fault injection", "ChipWhisperer"] },
 
       { y: "2024", mo: "Oct", o: "SMU", p: 3, h: "From coursework to research on real robots.", items: [
-        { k: "work", w: "Oct 2024", t: "Graduate Research Assistant, SMU", d: "Research on signals and mobile devices, applied to an assembly arm and a quadruped robot." }
+        { k: "role", w: "Oct 2024", t: "Graduate Research Assistant, SMU", d: "Research on signals and mobile devices, applied to an assembly arm and a quadruped robot." }
       ], s: ["RF sensing", "Quaternion CNN", "Research methods"] },
 
       { y: "2024", mo: "Aug", o: "Dallas AI", p: 3, h: "Building with AI.", items: [
@@ -127,32 +127,32 @@
       ], s: ["LLM applications"] },
 
       { y: "2024", mo: "Jan", o: "Atos → SMU", p: 3, h: "Stepped away from industry to go deeper into security.", items: [
-        { k: "work", w: "Jan 2024", t: "Concluded at Atos after 4.5 years", d: "Moved on to pursue graduate studies full time." },
+        { k: "role", w: "Jan 2024", t: "Concluded at Atos after 4.5 years", d: "Moved on to pursue graduate studies full time." },
         { k: "edu", w: "Jan 2024", t: "Started M.S. Cybersecurity, SMU (full time)", d: "Operating systems, data and network security, hardware security, AI, and AI for networking." }
       ], s: ["Network security", "AI for networking"] },
 
       { y: "2022", mo: "Feb", o: "Atos", p: 2, h: "Became the go-to for security issues and tough bugs.", items: [
-        { k: "work", w: "Feb 2022", t: "Promoted to Consultant, Automation Specialist", d: "Delivered BMC, BIOS, and FPGA images; reproduced customer bugs in the lab." },
+        { k: "role", w: "Feb 2022", t: "Promoted to Consultant, Automation Specialist", d: "Delivered BMC, BIOS, and FPGA images; reproduced customer bugs in the lab." },
         { k: "work", w: "2022 – 2024", t: "Security feature validation", d: "Firmware resilience, secure boot, secure upgrade, TPM and tamper switches." },
         { k: "work", w: "2022 – 2024", t: "Vulnerability fixes", d: "Fixed issues raised by the security team, including Heartbleed." }
       ], s: ["Secure boot", "Firmware resilience", "Vulnerability remediation"] },
 
       { y: "2019", mo: "Jul", o: "Atos", p: 2, h: "Moved from networks to the firmware beneath servers.", items: [
-        { k: "work", w: "Jul 2019", t: "Associate Consultant, BMC firmware, Atos", d: "OpenBMC on HPC servers from 2 to 32 sockets; validated and released builds in PLM." },
+        { k: "role", w: "Jul 2019", t: "Associate Consultant, BMC firmware, Atos", d: "OpenBMC on HPC servers from 2 to 32 sockets; validated and released builds in PLM." },
         { k: "work", w: "2019 – 2022", t: "Test automation", d: "Converted Bash to Python and ran test cycles on Jenkins." },
         { k: "work", w: "2019 – 2022", t: "Certification stress testing", d: "GPU and network stress with SPECpower, NVQual, and iperf." }
       ], s: ["OpenBMC", "Python", "Jenkins"] },
 
-      { y: "2015", mo: "Feb", o: "Tata Power SED", p: 1, h: "From lab to field: secure communications, end to end.", items: [
-        { k: "work", w: "Feb 2015", t: "Executive Engineer, Tata Power SED (full time)", d: "Managed vendor deliveries and customer trials for secure communication projects." },
+      { y: "2015", mo: "Feb", o: "Tata Power", p: 1, h: "From lab to field: secure communications, end to end.", items: [
+        { k: "role", w: "Feb 2015", t: "Executive Engineer, Tata Power SED (full time)", d: "Managed vendor deliveries and customer trials for secure communication projects." },
         { k: "work", w: "2015 – 2019", t: "Security testing and integration", d: "Validated an indigenous key exchange; demonstrated secure messaging from a phone to a hardened desktop." },
         { k: "work", w: "2015 – 2019", t: "Lab, network, and datacenter", d: "Ran the R&D lab and network; proofs of concept on tactical switches and core routers." }
       ], s: ["Security testing", "L2 / L3 switching", "Unified communications"] },
 
-      { y: "2014", mo: "Mar", o: "Tata Power SED", p: 1, h: "First role: hands-on with servers and virtualization.", items: [
-        { k: "work", w: "Mar 2014", t: "Trainee, Telecom Products, Tata Power SED", d: "Ported the platform from KVM to VMware, the major project of the traineeship." },
+      { y: "2014", mo: "Mar", o: "Tata Power", p: 1, h: "First role: hands-on with servers and virtualization.", items: [
+        { k: "role", w: "Mar 2014", t: "Trainee, Telecom Products, Tata Power SED", d: "Ported the platform from KVM to VMware, the major project of the traineeship." },
         { k: "work", w: "2014", t: "Server deployment", d: "Deployed VMware servers: OS installation, vCenter, configuration, and applications." }
-      ], s: ["KVM", "VMware vCenter", "Bash", "RHEL / Ubuntu"] },
+      ], s: ["KVM to VMware", "vCenter", "Linux"] },
 
       { y: "2014", mo: "Feb", o: "C-DAC", p: 0, h: "Specialized in infrastructure security.", items: [
         { k: "edu", w: "Feb 2014", t: "PG-Diploma, IT Infrastructure Systems Security, C-DAC", d: "Bengaluru." }
@@ -165,18 +165,15 @@
 
     var wheel = document.getElementById("wheel");
     var detail = document.getElementById("detail");
-    var strip = document.getElementById("phases");
     if (!wheel || !detail) return;
 
     var ITEM = 80;
+    var SHOW_SKILLS = true;
     var names = { role: "Role", research: "Research", award: "Award", edu: "Education", work: "" };
-
-    if (strip) {
-      strip.innerHTML = phases.map(function (p) {
-        return '<div class="ph"><span class="ph-n">' + p.n + '</span><span class="ph-r">' + p.r + '</span></div>';
-      }).join("");
-    }
-    var phEls = strip ? Array.prototype.slice.call(strip.querySelectorAll(".ph")) : [];
+    var dTop = document.getElementById("d-top");
+    var dPhase = document.getElementById("d-phase");
+    var dHead = document.getElementById("d-head");
+    var dFoot = document.getElementById("d-foot");
 
     wheel.innerHTML = '<div class="pad"></div>' + data.map(function (d) {
       return '<button class="yr" type="button"><span class="y">' + d.y + '</span><span class="m">' + d.mo + ' · ' + d.o + '</span></button>';
@@ -185,18 +182,27 @@
     var items = Array.prototype.slice.call(wheel.querySelectorAll(".yr"));
     var cur = -1, ticking = false, timer = null;
 
-    var SHOW_SKILLS = true;
-    var dTop = document.getElementById("d-top");
-    var dPhase = document.getElementById("d-phase");
-    var dHead = document.getElementById("d-head");
-    var dFoot = document.getElementById("d-foot");
+    function eventHtml(e, n) {
+      var label = names[e.k] ? ' · ' + names[e.k] : '';
+      return '<div class="ev" style="animation-delay:' + (n * 90) + 'ms">' +
+        '<i class="dot ' + e.k + '"></i><div>' +
+        '<p class="ev-when">' + e.w + label + '</p>' +
+        '<h3>' + e.t + '</h3><p>' + e.d + '</p>' +
+        '</div></div>';
+    }
+
+    function skillsHtml(list) {
+      return '<p class="label">Skills gained</p><div class="tags">' +
+        list.slice(0, 3).map(function (x, n) {
+          return '<span' + (n === 0 ? ' class="key"' : '') + '>' + x + '</span>';
+        }).join("") + '</div>';
+    }
 
     function show(i) {
       if (i === cur) return;
       cur = i;
       var d = data[i];
       items.forEach(function (el, j) { el.classList.toggle("active", j === i); });
-      phEls.forEach(function (el, j) { el.classList.toggle("on", j === d.p); });
 
       if (dTop) dTop.classList.add("fade");
       if (dFoot) dFoot.classList.add("fade");
@@ -204,18 +210,13 @@
       clearTimeout(timer);
 
       timer = setTimeout(function () {
-        if (dPhase) dPhase.textContent = phases[d.p].n + " · " + d.mo + " " + d.y;
+        if (dPhase) dPhase.textContent = phases[d.p] + " · " + d.mo + " " + d.y;
         if (dHead) dHead.textContent = d.h;
         if (dTop) dTop.classList.remove("fade");
-
-        detail.innerHTML = d.items.map(function (e, n) {
-          return '<div class="ev" style="animation-delay:' + (n * 90) + 'ms"><i class="dot ' + e.k + '"></i><div><p class="ev-when">' + e.w + (names[e.k] ? ' · ' + names[e.k] : '') + </p><h3>' + e.t + '</h3><p>' + e.d + '</p></div></div>';
-        }).join("");
-
+        detail.innerHTML = d.items.map(eventHtml).join("");
         if (dFoot) {
           if (SHOW_SKILLS) {
-            dFoot.innerHTML = '<p class="label">Skills gained</p><div class="tags">' +
-              d.s.slice(0, 3).map(function (x, n) { return '<span' + (n === 0 ? ' class="key"' : '') + '>' + x + '</span>'; }).join("") + '</div>';
+            dFoot.innerHTML = skillsHtml(d.s);
             dFoot.classList.remove("fade");
           } else {
             dFoot.style.display = "none";
@@ -249,11 +250,6 @@
       if (!ticking) { ticking = true; requestAnimationFrame(update); }
     }, { passive: true });
     items.forEach(function (el, i) { el.addEventListener("click", function () { go(i); }); });
-    phEls.forEach(function (el, j) {
-      el.addEventListener("click", function () {
-        for (var i = 0; i < data.length; i++) { if (data[i].p === j) { go(i); break; } }
-      });
-    });
     var up = document.getElementById("wheel-up"), down = document.getElementById("wheel-down");
     if (up) up.addEventListener("click", function () { go(cur - 1); });
     if (down) down.addEventListener("click", function () { go(cur + 1); });
