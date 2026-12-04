@@ -116,13 +116,7 @@ header .edu { font-size: 13px; color: #444; margin: 0; }
 /* Journey: card with fixed header, animated body, fixed footer */
 .detail-card {
   position: relative; display: flex; flex-direction: column;
-  height: 524px; padding: 28px 32px 0; overflow: hidden;
-  border: 1px solid #e3e8f4; border-radius: 14px; background: #fff;
-}
-.detail-card::before {
-  content: ""; position: absolute; left: -9px; top: 232px;
-  width: 16px; height: 16px; background: #fff;
-  border-left: 1px solid #e3e8f4; border-bottom: 1px solid #e3e8f4; transform: rotate(45deg);
+  height: 524px; padding: 28px 8px 0; overflow: hidden;
 }
 
 .d-top { flex-shrink: 0; transition: opacity 0.2s ease; }
@@ -143,12 +137,13 @@ header .edu { font-size: 13px; color: #444; margin: 0; }
 .ev p { font-size: 14px; color: #444; margin: 0; }
 
 .d-foot {
-  flex-shrink: 0; height: 58px; display: flex; align-items: center; gap: 12px;
-  border-top: 1px solid #f0f0f0; overflow: hidden; transition: opacity 0.25s ease;
+  flex-shrink: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+  padding: 14px 0; border-top: 1px solid #f0f0f0; transition: opacity 0.25s ease;
 }
 .d-foot .label { margin: 0; white-space: nowrap; }
-.d-foot .tags { flex-wrap: nowrap; gap: 6px; }
+.d-foot .tags { flex-wrap: wrap; gap: 6px; }
 .d-foot .tags span { font-size: 12px; padding: 3px 9px; white-space: nowrap; }
+.d-foot .tags span.key { border-color: #b5c8f0; background: #f1f5fd; color: #2457d6; }
 
 /* Phones */
 @media (max-width: 860px) {
@@ -162,7 +157,6 @@ header .edu { font-size: 13px; color: #444; margin: 0; }
   .wheel .pad { height: 80px; }
   .wheel-line { top: 80px; }
   .detail-card { height: auto; padding: 20px 20px 0; }
-  .detail-card::before { display: none; }
   .d-foot { height: auto; padding: 12px 0; flex-wrap: wrap; }
   .d-foot .tags { flex-wrap: wrap; }
 }
