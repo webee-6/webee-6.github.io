@@ -20,8 +20,6 @@ permalink: /expertise/
     <span>NIST SP 800-193</span><span>TPM 2.0</span><span>Tamper switches</span>
     <span>Secure logins</span><span>Vulnerability remediation</span>
   </div>
-
-  <p class="x-more"><a href="{{ '/journey/' | relative_url }}">See how this developed over my career →</a></p>
 </div>
 
 <div class="xpanel" id="x-servers">
@@ -41,8 +39,6 @@ permalink: /expertise/
     <span>SPECpower</span><span>NVQual</span><span>iperf</span>
     <span>Certification stress testing</span>
   </div>
-
-  <p class="x-more"><a href="{{ '/journey/' | relative_url }}">See how this developed over my career →</a></p>
 </div>
 
 <div class="xpanel" id="x-comms">
@@ -60,8 +56,6 @@ permalink: /expertise/
     <span>Tactical switches</span><span>Core routers</span><span>L2 / L3 switching</span>
     <span>VLAN</span><span>VPN</span><span>Firewalls</span><span>Thin-bandwidth testing</span>
   </div>
-
-  <p class="x-more"><a href="{{ '/journey/' | relative_url }}">See how this developed over my career →</a></p>
 </div>
 
 <div class="xpanel" id="x-automation">
@@ -78,8 +72,6 @@ permalink: /expertise/
     <span>Python</span><span>Bash</span><span>Jenkins</span><span>VMware vCenter</span>
     <span>KVM</span><span>RHEL</span><span>Ubuntu</span><span>Datacenter and lab management</span>
   </div>
-
-  <p class="x-more"><a href="{{ '/journey/' | relative_url }}">See how this developed over my career →</a></p>
 </div>
 
 <div class="xpanel" id="x-research">
@@ -97,6 +89,4 @@ permalink: /expertise/
     <span>RF sensing</span><span>ML-based user verification</span><span>Side-channel analysis</span>
     <span>DPA / CPA</span><span>Fault injection</span><span>ChipWhisperer</span><span>Quaternion CNN</span>
   </div>
-
-  <p class="x-more"><a href="{{ '/journey/' | relative_url }}">See how this developed over my career →</a></p>
 </div>
