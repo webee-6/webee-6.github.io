@@ -124,8 +124,8 @@ header .edu { font-size: 13px; color: #444; margin: 0; }
 .d-phase { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #2457d6; margin: 0 0 6px; min-height: 18px; }
 .d-head { font-size: 20px; font-weight: 600; color: #111; line-height: 1.4; letter-spacing: -0.01em; margin: 0; min-height: 56px; }
 
-.d-body { flex: 1; overflow: hidden; padding: 20px 0 8px; border-top: 1px solid #f0f0f0; margin-top: 16px; }
-.ev { display: flex; gap: 12px; padding: 0 0 16px; animation: evIn 0.4s ease both; }
+.d-body { flex: 1; overflow: hidden; padding: 16px 0 4px; border-top: 1px solid #f0f0f0; margin-top: 14px; }
+.ev { display: flex; gap: 12px; padding: 0 0 12px; animation: evIn 0.4s ease both; }
 @keyframes evIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 .dot { flex-shrink: 0; width: 10px; height: 10px; border-radius: 50%; border: 2px solid #888; margin-top: 6px; }
 .dot.role { border-color: #2457d6; }
