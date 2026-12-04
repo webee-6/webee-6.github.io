@@ -103,7 +103,7 @@
       { y: "2026", mo: "Aug", o: "Celestica", p: 4, h: "Validating the hardware AI runs on, security included.", items: [
         { k: "role", w: "Aug 2026", t: "Lead Engineer, Celestica LLC", d: "Validating high-performance servers and switches built for AI: BMC, BIOS, GPU, and AI workloads." },
         { k: "role", w: "Aug 2026", t: "Platform security validation", d: "Hardware root-of-trust, PFR, secure boot with signed images, certificates, and secure logins." }
-      ], s: ["AI workload validation", "GPU validation", "PFR", "Hardware root-of-trust"] },
+      ], s: ["Hardware root-of-trust", "PFR", "AI workload validation"] },
 
       { y: "2025", mo: "Dec", o: "SMU", p: 3, h: "Defended the thesis and graduated.", items: [
         { k: "edu", w: "Dec 2025", t: "M.S. Cybersecurity, SMU", d: "Graduated with a 3.87 GPA." },
@@ -135,7 +135,7 @@
         { k: "role", w: "Feb 2022", t: "Promoted to Consultant, Automation Specialist", d: "Supported smooth delivery of BMC, BIOS, and FPGA images, and reproduced customer bugs in the lab." },
         { k: "role", w: "2022 – 2024", t: "Security feature validation", d: "Firmware resilience, secure boot, user management, secure upgrade, and TPM and tamper switches." },
         { k: "role", w: "2022 – 2024", t: "Vulnerability fixes", d: "Addressed issues raised by the security team, including Heartbleed exposure." }
-      ], s: ["Secure boot", "Firmware resilience", "TPM", "Vulnerability remediation"] },
+      ], s: ["Secure boot", "Firmware resilience", "Vulnerability remediation"] },
 
       { y: "2019", mo: "Jul", o: "Atos", p: 2, h: "Moved from networks to the firmware beneath servers.", items: [
         { k: "role", w: "Jul 2019", t: "Associate Consultant, BMC firmware, Atos", d: "OpenBMC for high-performance servers from 2 to 32 sockets. Validated release builds and ran release cycles in PLM." },
@@ -215,7 +215,7 @@
         if (dFoot) {
           if (SHOW_SKILLS) {
             dFoot.innerHTML = '<p class="label">Skills gained</p><div class="tags">' +
-              d.s.map(function (x) { return '<span>' + x + '</span>'; }).join("") + '</div>';
+              d.s.slice(0, 3).map(function (x, n) { return '<span' + (n === 0 ? ' class="key"' : '') + '>' + x + '</span>'; }).join("") + '</div>';
             dFoot.classList.remove("fade");
           } else {
             dFoot.style.display = "none";
