@@ -5,7 +5,13 @@ email: webee6@gmail.com
 linkedin: https://linkedin.com/in/vinobalaji-arumugam-88514aa9
 github_url: https://github.com/webee-6
 bio: "Hardware and firmware security engineer with 11+ years across defense communications, enterprise servers, and research. Currently focused on AI server platforms."
-education: "M.S. Cybersecurity, SMU (2025) · PG-Diploma, IT Infrastructure Systems Security, C-DAC · B.E. Electronics and Communication, Anna University"
+education:
+  - degree: M.S. Cybersecurity
+    school: Southern Methodist University, 2025
+  - degree: PG-Diploma, IT Infrastructure Systems Security
+    school: C-DAC, Bengaluru
+  - degree: B.E. Electronics and Communication
+    school: Anna University
 resume: /resume.pdf
 logo: /photo.jpg
 remote_theme: pages-themes/minimal@v0.2.0
