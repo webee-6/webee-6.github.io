@@ -75,7 +75,12 @@
         </div>
       </details>
 
-      {% if site.education %}<p class="label side">Education</p><p class="edu">{{ site.education }}</p>{% endif %}
+      {% if site.education %}
+      <p class="label side">Education</p>
+      {% for e in site.education %}
+      <div class="edu-item"><p class="edu-deg">{{ e.degree }}</p><p class="edu-sch">{{ e.school }}</p></div>
+      {% endfor %}
+      {% endif %}
     </header>
     <section>
       <nav class="nav">
