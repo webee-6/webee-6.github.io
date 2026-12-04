@@ -146,14 +146,24 @@ header .links { font-size: 14px; margin: 0 0 20px; white-space: nowrap; }
 .d-foot .tags { flex-wrap: wrap; gap: 6px; }
 .d-foot .tags span { font-size: 12px; padding: 3px 9px; white-space: nowrap; }
 .d-foot .tags span.key { border-color: #b5c8f0; background: #f1f5fd; color: #2457d6; }
-/* Expertise proof */
-.proof { margin: 10px 0 10px; padding: 8px 12px; background: #f7f7f5; border-radius: 8px; }
-.proof-h { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #666; margin: 2px 0 4px; }
-.proof a { display: block; font-size: 12.5px; line-height: 1.45; color: #333; padding: 6px 0; border-top: 1px solid #ebebe8; }
-.proof a:first-of-type { border-top: none; }
-.proof a span { display: block; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #2457d6; margin-bottom: 1px; }
-.proof a:hover { color: #111; text-decoration: none; }
-.proof a:hover span { text-decoration: underline; }
+
+/* Left panel link */
+.see { display: inline-block; font-size: 12.5px; font-weight: 500; margin: 10px 0 2px; }
+
+/* Expertise page */
+.xtabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+.xtab { font-size: 13px; padding: 6px 14px; border: 1px solid #e5e5e5; border-radius: 999px; background: #fff; color: #444; cursor: pointer; }
+.xtab:hover { border-color: #999; }
+.xtab.on { background: #f1f5fd; border-color: #b5c8f0; color: #2457d6; }
+.xpanel { display: none; max-width: 680px; }
+.xpanel.on { display: block; animation: evIn 0.35s ease both; }
+.x-title { font-size: 22px; letter-spacing: -0.02em; margin: 0 0 4px; }
+.x-desc { font-size: 15px; color: #555; margin: 0 0 22px; }
+.xcard { padding: 16px 0; border-top: 1px solid #f0f0f0; }
+.x-where { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #2457d6; margin: 0 0 4px; }
+.x-line { font-size: 15px; color: #222; line-height: 1.55; margin: 0 0 6px; }
+.xcard a { font-size: 13px; font-weight: 500; }
+
 /* Phones */
 @media (max-width: 860px) {
   body { overflow: auto; }
